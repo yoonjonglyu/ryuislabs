@@ -119,7 +119,7 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                 <div className={styles.cardTop}>
                   <span className={`${styles.ref} ${styles.mono}`}>{app.ref}</span>
                   {app.status === 'live' ? (
-                    <span className={`${styles.rating} ${styles.mono}`}>{app.rating}</span>
+                    <span className={`${styles.rating} ${styles.mono}`}>{ui.landing.available}</span>
                   ) : (
                     <span className={`${styles.soonBadge} ${styles.mono}`}>
                       {ui.abilityHub.closedBeta}

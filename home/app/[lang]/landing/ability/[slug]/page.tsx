@@ -90,6 +90,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
       operatingSystem: 'Android',
       applicationCategory: 'ProductivityApplication',
       playUrl: app.playUrl,
+      pricing: app.pricing,
       rating: app.rating,
       reviews: app.reviews,
       features: app.features,
@@ -99,12 +100,12 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
 
   const appFaqSchema = getFaqSchema([
     {
-      question: `${app.name}의 주요 컨셉과 설계 철학은 무엇인가요?`,
+      question: ui.detail.faqPurpose,
       answer: `${app.lineage}. ${app.intro} ${app.features.map((f) => `${f.title}: ${f.desc}`).join(' ')}`,
     },
     {
-      question: `${app.name}은 어디서 설치할 수 있나요?`,
-      answer: `Google Play 스토어에서 공식 배포되고 있으며, 백그라운드 안정성과 기기 내 데이터 보존을 제공합니다.`,
+      question: ui.detail.faqInstall,
+      answer: ui.detail.faqInstallAnswer,
     },
   ]);
 
@@ -140,13 +141,12 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
           </h1>
           <p className={styles.tagline}>{app.tagline}</p>
 
-          <div className={`${styles.statRow} ${styles.mono}`}>
-            <span className={styles.stat}>{app.rating}</span>
-            <span className={styles.statSep}>/</span>
-            <span className={styles.stat}>{app.reviews}</span>
-            <span className={styles.statSep}>/</span>
-            <span className={styles.stat}>{app.downloads}</span>
-          </div>
+          {app.status === 'live' && (
+            <div className={`${styles.statRow} ${styles.mono}`}>
+              <span className={styles.stat}>{app.pricing === 'paid' ? ui.landing.paidApp : ui.landing.available}</span>
+              {app.version && <><span className={styles.statSep}>/</span><span className={styles.stat}>v{app.version}</span></>}
+            </div>
+          )}
 
           <p className={styles.intro}>{app.intro}</p>
 
@@ -159,6 +159,16 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
             >
               {ui.detail.installPlayStore}
             </a>
+            {app.webUrl && (
+              <a href={app.webUrl} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
+                {ui.detail.openWeb}
+              </a>
+            )}
+            {app.projectUrl && (
+              <a href={app.projectUrl} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
+                {ui.detail.projectArchive}
+              </a>
+            )}
             <Link href={`/${locale}/landing/ability`} className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
               {ui.detail.backToSeries}
             </Link>

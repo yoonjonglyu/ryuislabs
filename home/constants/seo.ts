@@ -38,6 +38,9 @@ export const SEO_DATA: Record<
       'Gravity Time',
       '그래비티 타임',
       'Daoxin',
+      'Brain',
+      'ryuis-gamecore',
+      'Asharyu Design System',
       '도심',
       '인디 스튜디오',
       '1인 시스템 엔지니어링',
@@ -56,7 +59,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabs의 주요 출시 및 개발 제품군에는 무엇이 있나요?',
         answer:
-          '대표 제품군으로는 군사급 암호화(Argon2id + AES-256-GCM) 기반 로컬 오프라인 볼트인 SeedVault, 단일 목적의 초경량 메모 캡처 도구 MemoFlow, SF 중력 세계관 시간 통제 타이머 Gravity Time, 그리고 도가 수행 철학을 담은 내면 단련 앱 DaoXin(도심)이 있습니다.',
+          '출시 제품은 유료 오프라인 암호화 금고 SeedVault, 로컬 퍼스트 블록형 플래너 MemoFlow, 집중 타이머 ABILITY: Gravity & Time, 습관·수행 앱 ABILITY: DaoXin입니다. 엔지니어링 프로젝트로 초기 개발 중인 Brain, 공개 npm 게임 코어 ryuis-gamecore, Asharyu Design System을 별도로 소개합니다.',
       },
       {
         question: 'RyuisLabs의 비즈니스 모델 및 제휴 형태는 어떻게 되나요?',
@@ -82,6 +85,9 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'Brain',
+      'ryuis-gamecore',
+      'Asharyu Design System',
       'Systems Engineering Studio',
       'Solo Founder Software',
     ],
@@ -99,7 +105,7 @@ export const SEO_DATA: Record<
       {
         question: 'What applications are included in the RyuisLabs product portfolio?',
         answer:
-          'The portfolio includes SeedVault (military-grade local password & seed vault with Argon2id + AES-256-GCM), MemoFlow (lightweight draft & markdown capture utility), Gravity & Time (sci-fi pomodoro & focus controller), and DaoXin (Taoist mental discipline and habit mastery companion).',
+          'Released products include the paid offline encrypted vault SeedVault, the local-first block planner MemoFlow, the focus timer ABILITY: Gravity & Time, and the habit and mindfulness app ABILITY: DaoXin. Engineering projects include Brain (early R&D), the published npm library ryuis-gamecore, and Asharyu Design System.',
       },
       {
         question: 'What are the commercial tiers and integration options for RyuisLabs?',
@@ -126,6 +132,9 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'Brain',
+      'ryuis-gamecore',
+      'Asharyu Design System',
       'インディ開発スタジオ',
     ],
     faq: [
@@ -142,7 +151,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabsが提供する主な製品ラインナップは何ですか？',
         answer:
-          '軍事級暗号化(Argon2id + AES-256-GCM)のローカル金庫アプリ「SeedVault」、軽量メモ・ドラフトツール「MemoFlow」、SF的時間管理タイマー「Gravity Time」、道教の精神修練に基づく習慣形成アプリ「DaoXin(道心)」などを展開しています。',
+          '公開済み製品には有料オフライン暗号化保管庫 SeedVault、ローカルファーストのブロック型プランナー MemoFlow、集中タイマー ABILITY: Gravity & Time、習慣・修行アプリ ABILITY: DaoXin があります。開発初期の Brain、公開 npm ライブラリ ryuis-gamecore、Asharyu Design System はエンジニアリングプロジェクトとして紹介します。',
       },
     ],
   },
@@ -163,6 +172,9 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'Brain',
+      'ryuis-gamecore',
+      'Asharyu Design System',
       '獨立工程工作室',
     ],
     faq: [
@@ -179,7 +191,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabs 旗下有哪些核心產品？',
         answer:
-          '包括採用軍規加密(Argon2id + AES-256-GCM)的本機金庫 SeedVault、輕量化草稿記錄工具 MemoFlow、科幻重力風格專注計時器 Gravity Time，以及融合東方道家修養的習慣精進工具 DaoXin（道心）。',
+          '已推出的產品包括付費離線加密保險庫 SeedVault、本機優先區塊式規劃工具 MemoFlow、專注計時器 ABILITY: Gravity & Time，以及習慣與正念工具 ABILITY: DaoXin。工程專案另包括研發初期的 Brain、已發布的 npm 函式庫 ryuis-gamecore 與 Asharyu Design System。',
       },
     ],
   },
@@ -203,14 +215,14 @@ export function getOrganizationSchema() {
       '@type': 'Person',
       name: 'ryuis',
       jobTitle: 'Founder & Systems Engineer',
-      url: 'https://yoonjonglyu.github.io',
+      url: 'https://archive.ryuislabs.com/',
       sameAs: [
         'https://github.com/yoonjonglyu',
         'https://play.google.com/store/apps/dev?id=7405269184068017564',
       ],
     },
     sameAs: [
-      'https://yoonjonglyu.github.io',
+      'https://archive.ryuislabs.com/',
       'https://play.google.com/store/apps/dev?id=7405269184068017564',
     ],
     description:
@@ -274,6 +286,7 @@ export function getSoftwareApplicationSchema(
     operatingSystem?: string;
     applicationCategory?: string;
     playUrl?: string;
+    pricing?: 'free' | 'paid';
     rating?: string;
     reviews?: string;
     features?: { title: string; desc: string }[];
@@ -294,19 +307,17 @@ export function getSoftwareApplicationSchema(
     publisher: {
       '@id': `${SITE_URL}/#organization`,
     },
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
+    ...(app.pricing === 'free' && {
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    }),
     ...(app.playUrl && { downloadUrl: app.playUrl, installUrl: app.playUrl }),
-    ...(ratingValue && {
+    ...(ratingValue && reviewCount && {
       aggregateRating: {
         '@type': 'AggregateRating',
         ratingValue: ratingValue,
         bestRating: '5',
         worstRating: '1',
-        ratingCount: reviewCount || 10,
+        ratingCount: reviewCount,
       },
     }),
     ...(app.features && {

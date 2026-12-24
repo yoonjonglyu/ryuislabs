@@ -40,6 +40,13 @@ export interface UiTranslations {
     titleLine1: string;
     titleLine2: string;
     desc: string;
+    appsTitle: string;
+    engineeringTitle: string;
+    engineeringDesc: string;
+    viewProject: string;
+    viewProjectSite: string;
+    available: string;
+    paidApp: string;
     viewSeries: string;
     viewStore: string;
     viewDetail: string;
@@ -59,6 +66,12 @@ export interface UiTranslations {
   detail: {
     soonTag: string;
     installPlayStore: string;
+    openWeb: string;
+    projectArchive: string;
+    faqPurpose: string;
+    faqData: string;
+    faqInstall: string;
+    faqInstallAnswer: string;
     comingSoonNotice: string;
     backToProducts: string;
     backToSeries: string;
@@ -84,7 +97,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       ctaInquire: '비즈니스 문의',
     },
     status: {
-      badge: 'FLAGSHIP MODULE / RYUis : STATUS',
+      badge: 'RYUis : STATUS / 개발 중인 플래그십',
       title: '감시 없이 증명하는,',
       titleSub: '프라이버시 보존형 상태창',
       desc: '온디바이스 AI 비전이 시선과 관절 움직임을 기기 안에서만 분석하고, 원본 영상은 즉시 폐기합니다. 남는 건 조작 불가능한 암호화 스탯뿐 — 얼굴도, 방 안 풍경도 서버로 나가지 않습니다.',
@@ -109,6 +122,13 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine1: '하나의 원리로,',
       titleLine2: '여러 형태의 도구를 만듭니다.',
       desc: 'RyuisLabs는 하나의 제품에 머무르지 않습니다. 몰입을 다루는 시리즈, 기록을 다루는 유틸리티, 비밀을 다루는 보안 도구 — 각자 다른 문제를 풀지만, 감성이 아닌 인과로 설계한다는 원칙은 동일합니다.',
+      appsTitle: '출시 제품',
+      engineeringTitle: '엔지니어링 프로젝트',
+      engineeringDesc: '공개 연구·개발과 개발자 도구입니다. 출시된 소비자 앱과 구분합니다.',
+      viewProject: '프로젝트 기록 →',
+      viewProjectSite: '프로젝트 사이트 →',
+      available: '출시됨',
+      paidApp: '유료 앱',
       viewSeries: '시리즈 보기 →',
       viewStore: 'Play 스토어 →',
       viewDetail: '자세히 보기 →',
@@ -127,6 +147,12 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     },
     detail: {
       soonTag: '출시 임박',
+      openWeb: '웹 앱 열기',
+      projectArchive: '프로젝트 기록',
+      faqPurpose: '어떤 기능을 제공하는 앱인가요?',
+      faqData: '데이터는 어떻게 보관되나요?',
+      faqInstall: '어디서 설치할 수 있나요?',
+      faqInstallAnswer: 'Google Play에서 설치할 수 있습니다. 가격과 제공 여부는 스토어에서 확인할 수 있습니다.',
       installPlayStore: 'Play 스토어에서 설치',
       comingSoonNotice: '곧 공개됩니다',
       backToProducts: '← 전체 제품으로 돌아가기',
@@ -151,7 +177,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       ctaInquire: 'Business Inquiry',
     },
     status: {
-      badge: 'FLAGSHIP MODULE / RYUis : STATUS',
+      badge: 'RYUis : STATUS / Flagship in development',
       title: 'Tamper-Proof Verification,',
       titleSub: 'Privacy-Preserving Status HUD',
       desc: 'On-device AI vision analyzes gaze and kinematic movement strictly inside the device, purging raw footage instantly. Only immutable encrypted metrics remain—zero facial or background telemetry ever leaves the hardware.',
@@ -176,6 +202,13 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine1: 'From a Single Principle,',
       titleLine2: 'We Construct Diverse Instruments.',
       desc: 'RyuisLabs does not confine itself to a solitary product. From mastery series to friction-free utilities and encrypted vaults—each tackles distinct domains, yet all adhere to engineered causality.',
+      appsTitle: 'Released products',
+      engineeringTitle: 'Engineering projects',
+      engineeringDesc: 'Public R&D and developer tools, distinct from released consumer apps.',
+      viewProject: 'Project archive →',
+      viewProjectSite: 'Project site →',
+      available: 'Available',
+      paidApp: 'Paid app',
       viewSeries: 'View Series →',
       viewStore: 'Google Play →',
       viewDetail: 'Learn More →',
@@ -194,6 +227,12 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     },
     detail: {
       soonTag: 'COMING SOON',
+      openWeb: 'Open web app',
+      projectArchive: 'Project archive',
+      faqPurpose: 'What does this app do?',
+      faqData: 'How is user data stored?',
+      faqInstall: 'Where can I install it?',
+      faqInstallAnswer: 'The app is available on Google Play. Check the store for current pricing and availability.',
       installPlayStore: 'Install on Google Play',
       comingSoonNotice: 'Public release coming soon',
       backToProducts: '← Back to All Products',
@@ -218,7 +257,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       ctaInquire: 'ビジネスお問い合わせ',
     },
     status: {
-      badge: 'FLAGSHIP MODULE / RYUis : STATUS',
+      badge: 'RYUis : STATUS / 開発中の旗艦プロジェクト',
       title: '監視を伴わずに証明する、',
       titleSub: 'プライバシー保護型ステータスHUD',
       desc: 'オンデバイスAIビジョンが視線と骨格動作を端末内のみで解析し、元映像は即時破棄。残るのは改ざん不可能な暗号化統計値のみ — 顔や室内の様子がサーバーへ送信されることは一切ありません。',
@@ -243,6 +282,13 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine1: '一つの原理から、',
       titleLine2: '多様な形態のツールを創出する。',
       desc: 'RyuisLabsは単一の製品にとどまりません。没入を司るシリーズ、記録を司るユーティリティ、機密を守る暗号保管庫 — 挑む領域は異なれど、「感性ではなく因果で設計する」という原則は一貫しています。',
+      appsTitle: '公開済み製品',
+      engineeringTitle: 'エンジニアリングプロジェクト',
+      engineeringDesc: '公開研究開発と開発者向けツールです。公開済みの一般向けアプリとは区別します。',
+      viewProject: 'プロジェクト記録 →',
+      viewProjectSite: 'プロジェクトサイト →',
+      available: '公開中',
+      paidApp: '有料アプリ',
       viewSeries: 'シリーズを見る →',
       viewStore: 'Playストア →',
       viewDetail: '詳細を見る →',
@@ -261,6 +307,12 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     },
     detail: {
       soonTag: '近日公開',
+      openWeb: 'Web アプリを開く',
+      projectArchive: 'プロジェクト記録',
+      faqPurpose: 'どのような機能を備えたアプリですか？',
+      faqData: 'データはどのように保存されますか？',
+      faqInstall: 'どこからインストールできますか？',
+      faqInstallAnswer: 'Google Play からインストールできます。価格と提供状況はストアで確認してください。',
       installPlayStore: 'Playストアでインストール',
       comingSoonNotice: '近日一般公開予定',
       backToProducts: '← 全製品一覧へ戻る',
@@ -285,7 +337,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       ctaInquire: '商務合作洽詢',
     },
     status: {
-      badge: 'FLAGSHIP MODULE / RYUis : STATUS',
+      badge: 'RYUis : STATUS / 開發中的旗艦專案',
       title: '無侵入式客觀證明，',
       titleSub: '隱私保護型狀態儀表板',
       desc: '本機端 AI 視覺演算僅於設備內部解析視線與肢體骨架運動，原始影像即刻銷毀。僅保留不可篡改之加密統計指標 — 面容與私人空間畫面絕不上傳至伺服器。',
@@ -310,6 +362,13 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine1: '源自單一法則，',
       titleLine2: '淬煉多元形態之數位器具。',
       desc: 'RyuisLabs 不拘泥於單一產品。從專注修煉系列、零摩擦筆記工具到高強度加密保險庫 — 雖應對不同問題領域，但「以因果替代感性設計」之核心原則始終如一。',
+      appsTitle: '已推出的產品',
+      engineeringTitle: '工程專案',
+      engineeringDesc: '公開研發與開發者工具，與已推出的消費者應用程式分開呈現。',
+      viewProject: '專案紀錄 →',
+      viewProjectSite: '專案網站 →',
+      available: '已推出',
+      paidApp: '付費 App',
       viewSeries: '檢視系列 →',
       viewStore: '前往 Play 商店 →',
       viewDetail: '深入了解 →',
@@ -328,6 +387,12 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     },
     detail: {
       soonTag: '即將推出',
+      openWeb: '開啟網頁 App',
+      projectArchive: '專案紀錄',
+      faqPurpose: '這款 App 提供哪些功能？',
+      faqData: '資料如何儲存？',
+      faqInstall: '在哪裡可以安裝這款 App？',
+      faqInstallAnswer: '可於 Google Play 安裝。請至商店確認目前價格與提供狀態。',
       installPlayStore: '於 Google Play 安裝',
       comingSoonNotice: '即將正式推出',
       backToProducts: '← 返回全產品列表',

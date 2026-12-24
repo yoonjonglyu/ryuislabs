@@ -13,6 +13,7 @@ export interface CatalogEntry {
   accent: string;
   status: 'live' | 'soon';
   rating?: string;
+  pricing?: 'free' | 'paid';
   href: string;
   external?: boolean;
 }
@@ -24,6 +25,10 @@ export interface StandaloneProduct {
   ref: string;
   accent: string;
   status: 'live' | 'soon';
+  version?: string;
+  pricing?: 'free' | 'paid';
+  webUrl?: string;
+  projectUrl?: string;
   rating?: string;
   reviews?: string;
   downloads?: string;
@@ -43,9 +48,13 @@ export interface AbilityApp {
   ref: string;
   accent: string;
   status: 'live' | 'beta';
-  rating: string;
-  reviews: string;
-  downloads: string;
+  version?: string;
+  pricing?: 'free' | 'paid';
+  webUrl?: string;
+  projectUrl?: string;
+  rating?: string;
+  reviews?: string;
+  downloads?: string;
   intro: string;
   features: ProductFeature[];
   screenshots: string[];

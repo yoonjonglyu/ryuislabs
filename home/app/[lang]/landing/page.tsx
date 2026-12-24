@@ -5,6 +5,7 @@ import SubHeader from '@/components/common/SubHeader';
 import Reveal from '@/components/common/Reveal';
 import { LOCALES, normalizeLocale } from '@/constants/i18n';
 import { getProductsData } from '@/constants/products';
+import { getEngineeringProjects } from '@/constants/translations/projects';
 import { getCompanyTranslation } from '@/constants/translations/company';
 import { getUiTranslations } from '@/constants/translations/ui';
 import { SITE_URL, getAlternateLanguages, getBreadcrumbSchema } from '@/constants/seo';
@@ -49,6 +50,7 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
   const { lang } = await params;
   const locale = normalizeLocale(lang);
   const productsData = getProductsData(locale);
+  const engineeringProjects = getEngineeringProjects(locale);
   const companyData = getCompanyTranslation(locale);
   const ui = getUiTranslations(locale);
 
@@ -70,7 +72,7 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
         position: index + 1,
         name: entry.name,
         description: entry.desc,
-        url: entry.href ? `${SITE_URL}${entry.href}` : undefined,
+        url: entry.href ? (entry.external ? entry.href : `${SITE_URL}${entry.href}`) : undefined,
       })),
     },
   };
@@ -101,6 +103,7 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
 
       <section className={`${styles.wrap} ${styles.section}`}>
         <Reveal>
+          <h2 className={styles.sectionTitle}>{ui.landing.appsTitle}</h2>
           <div className={styles.cardGrid}>
             {productsData.catalogEntries.map((entry) => {
               const isExternal = entry.external;
@@ -109,7 +112,7 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
                   <div className={styles.cardTop}>
                     <span className={`${styles.ref} ${styles.mono}`}>{entry.ref}</span>
                     {entry.status === 'live' ? (
-                      entry.rating && <span className={`${styles.rating} ${styles.mono}`}>{entry.rating}</span>
+                      <span className={`${styles.rating} ${styles.mono}`}>{entry.pricing === 'paid' ? ui.landing.paidApp : ui.landing.available}</span>
                     ) : (
                       <span className={`${styles.soonBadge} ${styles.mono}`}>{ui.landing.soonBadge}</span>
                     )}
@@ -172,6 +175,37 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
                 </div>
               );
             })}
+          </div>
+        </Reveal>
+      </section>
+
+      <section className={`${styles.wrap} ${styles.section}`}>
+        <Reveal>
+          <h2 className={styles.sectionTitle}>{ui.landing.engineeringTitle}</h2>
+          <p className={styles.sectionDescription}>{ui.landing.engineeringDesc}</p>
+          <div className={styles.cardGrid}>
+            {engineeringProjects.map((project) => (
+              <article
+                key={project.key}
+                className={styles.card}
+                style={{ ['--accent' as string]: project.accent }}
+              >
+                <div className={styles.cardTop}>
+                  <span className={`${styles.ref} ${styles.mono}`}>{project.status}</span>
+                </div>
+                <h3>{project.name}</h3>
+                <p className={styles.tagline}>{project.tagline}</p>
+                <p className={styles.desc}>{project.desc}</p>
+                <div className={styles.projectLinks}>
+                  <a href={project.archive} target="_blank" rel="noopener noreferrer" className={`${styles.projectLink} ${styles.mono}`}>
+                    {ui.landing.viewProject}
+                  </a>
+                  <a href={project.href} target="_blank" rel="noopener noreferrer" className={`${styles.projectLink} ${styles.mono}`}>
+                    {ui.landing.viewProjectSite}
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
         </Reveal>
       </section>

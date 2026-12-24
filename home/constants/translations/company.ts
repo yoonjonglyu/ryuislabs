@@ -90,12 +90,22 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
         {
           name: 'PORTFOLIO / ISA_ARCHIVE',
           desc: '전체 프로젝트 아카이브 — 지금까지의 실행 기록',
-          url: 'https://yoonjonglyu.github.io',
+          url: 'https://archive.ryuislabs.com/',
         },
         {
           name: 'ABILITY_SERIES',
           desc: '모든 형태의 숙련을 다루는 Android 앱 포트폴리오',
           url: 'https://play.google.com/store/apps/dev?id=7405269184068017564',
+        },
+        {
+          name: 'BRAIN / AGENT_HARNESS',
+          desc: '로컬 퍼스트 AI 에이전트 하네스 — 초기 연구·개발',
+          url: 'https://archive.ryuislabs.com/work/brain/',
+        },
+        {
+          name: 'RYUIS_GAMECORE',
+          desc: '결정론적 헤드리스 게임 코어 — v1.2.0',
+          url: 'https://archive.ryuislabs.com/archive/package/ryuis-gamecore/',
         },
         {
           name: 'ASHARYU_DESIGN_SYSTEM',
@@ -184,12 +194,22 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
         {
           name: 'PORTFOLIO / ISA_ARCHIVE',
           desc: 'Comprehensive project archive — Execution log to date',
-          url: 'https://yoonjonglyu.github.io',
+          url: 'https://archive.ryuislabs.com/',
         },
         {
           name: 'ABILITY_SERIES',
           desc: 'Android application portfolio covering all forms of mastery',
           url: 'https://play.google.com/store/apps/dev?id=7405269184068017564',
+        },
+        {
+          name: 'BRAIN / AGENT_HARNESS',
+          desc: 'Local-first AI agent harness — R&D / open source',
+          url: 'https://archive.ryuislabs.com/work/brain/',
+        },
+        {
+          name: 'RYUIS_GAMECORE',
+          desc: 'Deterministic headless game core — v1.2.0',
+          url: 'https://archive.ryuislabs.com/archive/package/ryuis-gamecore/',
         },
         {
           name: 'ASHARYU_DESIGN_SYSTEM',
@@ -278,12 +298,22 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
         {
           name: 'PORTFOLIO / ISA_ARCHIVE',
           desc: '全プロジェクトアーカイブ — これまでの実行記録',
-          url: 'https://yoonjonglyu.github.io',
+          url: 'https://archive.ryuislabs.com/',
         },
         {
           name: 'ABILITY_SERIES',
           desc: 'あらゆる形態の習練を扱うAndroidアプリポートフォリオ',
           url: 'https://play.google.com/store/apps/dev?id=7405269184068017564',
+        },
+        {
+          name: 'BRAIN / AGENT_HARNESS',
+          desc: 'ローカルファースト AI エージェントハーネス — 研究・開発',
+          url: 'https://archive.ryuislabs.com/work/brain/',
+        },
+        {
+          name: 'RYUIS_GAMECORE',
+          desc: '決定論的ヘッドレスゲームコア — v1.2.0',
+          url: 'https://archive.ryuislabs.com/archive/package/ryuis-gamecore/',
         },
         {
           name: 'ASHARYU_DESIGN_SYSTEM',
@@ -372,12 +402,22 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
         {
           name: 'PORTFOLIO / ISA_ARCHIVE',
           desc: '完整專案成果庫 — 迄今為止的系統實現紀錄',
-          url: 'https://yoonjonglyu.github.io',
+          url: 'https://archive.ryuislabs.com/',
         },
         {
           name: 'ABILITY_SERIES',
           desc: '涵蓋多元心智與專注訓練的 Android 應用系列',
           url: 'https://play.google.com/store/apps/dev?id=7405269184068017564',
+        },
+        {
+          name: 'BRAIN / AGENT_HARNESS',
+          desc: '本機優先 AI 代理程式執行框架 — 研究與開發',
+          url: 'https://archive.ryuislabs.com/work/brain/',
+        },
+        {
+          name: 'RYUIS_GAMECORE',
+          desc: '確定性無頭遊戲核心 — v1.2.0',
+          url: 'https://archive.ryuislabs.com/archive/package/ryuis-gamecore/',
         },
         {
           name: 'ASHARYU_DESIGN_SYSTEM',

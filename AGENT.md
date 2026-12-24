@@ -56,7 +56,8 @@ home/
     └── translations/                  # 언어별 번역 리소스
         ├── ui.ts                      # 네비게이션, 공통 버튼, 모달, 푸터 텍스트 사전
         ├── company.ts                 # 기업 소개, 부팅 터미널, 상태 모듈, 타깃, BM 번역
-        └── products.ts                # 제품 카탈로그, 앱 상세(기능, 통계, 소개) 번역
+        ├── products.ts                # 출시 앱 카탈로그, 상세 번역
+        └── projects.ts                # 공개 엔지니어링 프로젝트
 ```
 
 ### 3.3 언어 전환 메커니즘
@@ -150,13 +151,20 @@ ryuislabs/
   - **B2B2C**: 학부모, PT 코치 등 제3자 신뢰 검증 리포트 제공.
   - **B2B**: 스터디카페, 관리형 학원, 피트니스 센터용 검증 SDK/API 라이선스.
 
-### 6.2 프로덕트 카탈로그
+### 6.2 프로덕트 카탈로그 (공개 출시 제품)
 1. **ABILITY Series**:
-   - `ABILITY: Gravity & Time`: 딥 그레이 SF 테마, 클래식/포모도로/인터벌 3중 모드 및 백그라운드 안정성.
-   - `ABILITY: DaoXin (도심)`: 수묵화·서예 질감, 일상 습관의 정신 수행화, 경지·별자리 통계 시스템.
+   - `ABILITY: Gravity & Time`: 딥 그레이 SF 테마, 클래식/포모도로/인터벌/딥 포커스 4모드, CoreTier, Gravity Heatmap 및 백그라운드 알림.
+   - `ABILITY: DaoXin (도심)`: 수묵화·서예 질감, 일상 습관의 정신 수행화, 공법·경지 성장, 일일 화두, 수행록 및 호흡 리추얼.
 2. **Standalone Utilities**:
-   - `MemoFlow`: 즉각적인 생각 캡처, 드래프트 모드, 다중 포맷 익스포트(HTML/MD/JSON).
-   - `SeedVault`: Argon2id + AES-256-GCM 기반 로컬 제로 지식 암호화 금고 (Google Play 출시 완료: `com.ryuislabs.seedvault`).
+   - `MemoFlow`: 6종 블록의 로컬 퍼스트 플래너, IndexedDB, 선택적 Google Drive 동기화, 복구 스냅샷, 다중 포맷 익스포트.
+   - `SeedVault`: Argon2id + AES-256-GCM 기반 유료 오프라인 암호화 금고, 생체 인증·키 회전·QR 백업 (Google Play 출시 완료: `com.ryuislabs.seedvault`).
+
+### 6.3 공개 엔지니어링 프로젝트
+- **Brain**: 로컬 퍼스트 AI 에이전트 하네스 (초기 R&D, 공개 npm 패키지).
+- **ryuis-gamecore**: 렌더러 독립적 결정론 게임 코어 (공개 npm v1.2.0).
+- **Asharyu Design System**: 크로스 프레임워크 디자인 토큰 및 Web Components.
+- 아카이브: https://archive.ryuislabs.com/
+- 상용 앱 카탈로그와 구분되며, 아카이브 상세 및 공개 패키지/문서로 연결합니다.
 
 ---
 

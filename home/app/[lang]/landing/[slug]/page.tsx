@@ -89,6 +89,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
       operatingSystem: 'Android',
       applicationCategory: slug === 'seedvault' ? 'SecurityApplication' : 'ProductivityApplication',
       playUrl: product.playUrl,
+      pricing: product.pricing,
       rating: product.rating,
       reviews: product.reviews,
       features: product.features,
@@ -98,12 +99,12 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
   const productFaqSchema = getFaqSchema([
     {
-      question: `${product.name}의 핵심 목적과 작동 방식은 무엇인가요?`,
+      question: ui.detail.faqPurpose,
       answer: `${product.intro} ${product.features.map((f) => `${f.title}: ${f.desc}`).join(' ')}`,
     },
     {
-      question: `${product.name}의 데이터는 어떻게 보관되나요?`,
-      answer: '데이터는 외부 원격 서버로 전송되지 않으며, 기기 내 로컬 샌드박스에만 보관됩니다.',
+      question: ui.detail.faqData,
+      answer: product.slug === 'memoflow' ? product.features[1].desc + ' ' + product.features[2].desc : product.features[0].desc + ' ' + product.features[1].desc,
     },
   ]);
 
@@ -139,13 +140,10 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
           <h1>{product.name}</h1>
           <p className={styles.tagline}>{product.tagline}</p>
 
-          {product.status === 'live' && (product.rating || product.reviews || product.downloads) && (
+          {product.status === 'live' && (
             <div className={`${styles.statRow} ${styles.mono}`}>
-              {product.rating && <span className={styles.stat}>{product.rating}</span>}
-              {product.rating && (product.reviews || product.downloads) && <span className={styles.statSep}>/</span>}
-              {product.reviews && <span className={styles.stat}>{product.reviews}</span>}
-              {product.reviews && product.downloads && <span className={styles.statSep}>/</span>}
-              {product.downloads && <span className={styles.stat}>{product.downloads}</span>}
+              <span className={styles.stat}>{product.pricing === 'paid' ? ui.landing.paidApp : ui.landing.available}</span>
+              {product.version && <><span className={styles.statSep}>/</span><span className={styles.stat}>v{product.version}</span></>}
             </div>
           )}
 
@@ -165,6 +163,16 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
               <span className={`${styles.btn} ${styles.btnDisabled} ${styles.mono}`}>
                 {ui.detail.comingSoonNotice}
               </span>
+            )}
+            {product.webUrl && (
+              <a href={product.webUrl} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
+                {ui.detail.openWeb}
+              </a>
+            )}
+            {product.projectUrl && (
+              <a href={product.projectUrl} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
+                {ui.detail.projectArchive}
+              </a>
             )}
             <Link href={`/${locale}/landing`} className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
               {ui.detail.backToProducts}

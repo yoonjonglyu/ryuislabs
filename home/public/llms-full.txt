@@ -17,7 +17,9 @@ The studio produces zero-knowledge cryptographic utilities, on-device AI vision 
 
 ---
 
-## 2. Flagship Verification System: RYUis : STATUS
+## 2. Flagship R&D: RYUis : STATUS
+
+An in-development verification system. The modules and business tiers below describe its design and intended offering.
 
 ### Concept & Problem Statement
 Traditional productivity and fitness tracking relies on either unverifiable self-reporting (which lacks credibility) or invasive surveillance like always-on cloud cameras (which violates privacy). RYUis : STATUS resolves this trilemma via edge AI and zero-knowledge logging.
@@ -45,24 +47,24 @@ Traditional productivity and fitness tracking relies on either unverifiable self
 
 ## 3. Product Catalog & Application Specs
 
-### 3.1 SeedVault: Military-Grade Zero-Knowledge Vault
+### 3.1 SeedVault: Offline Encrypted Vault (paid Android app)
 - **Category**: Security & Cryptographic Storage (Android Native Utility)
 - **Play Store ID**: `com.ryuislabs.seedvault`
 - **Play Store URL**: https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault
 - **Technical Architecture**:
   - Key Derivation: Argon2id with high memory cost parameters.
-  - Encryption: AES-256-GCM authenticated cipher.
+  - Encryption: AES-256-GCM authenticated cipher; extensible envelope metadata and master key rotation.
   - Security Posture: 100% offline, zero internet permissions (`android.permission.INTERNET` omitted), biometric unlocking (Fingerprint/BiometricPrompt), auto-locking viewer, zero telemetry.
   - Primary Use Cases: Cryptocurrency recovery seed phrases, master passwords, 2FA backup codes, critical personal secrets.
 
-### 3.2 MemoFlow: Lightweight Draft & Markdown Utility
+### 3.2 MemoFlow: Local-First Block Planner
 - **Category**: Offline-First Writing & Note Organization
 - **Philosophy**: Rapid thought capture without cognitive clutter or onboarding friction.
 - **Key Features**:
-  - Rapid capture mode with dual draft & checklist switches.
-  - Local-first storage: All notes remain within local device sandbox.
-  - Multi-format lossless export: HTML, clean Markdown (.md), JSON backup.
-  - Zero external tracking, sub-second cold boot.
+  - Six configurable blocks: Memo, Todo, Note, Draft, Focus Timer, Counter.
+  - IndexedDB persistence, expiry, undo, 30-day trash.
+  - Optional Google Drive block-level synchronization with diff preview and five rollback snapshots.
+  - Multi-format export: HTML, Markdown, JSON.
 
 ### 3.3 ABILITY Series
 A unified design ecosystem examining mastery across divergent philosophical settings.
@@ -70,16 +72,24 @@ A unified design ecosystem examining mastery across divergent philosophical sett
 #### ABILITY: Gravity & Time (Momenta)
 - **Concept**: Deep grey sci-fi aesthetics simulating temporal dilation and gravitational focus.
 - **Features**:
-  - Triple timing engines: Classic stopwatch, Pomodoro cognitive interval, custom repetitive sprint intervals.
+  - Four timing modes: Classic, Pomodoro, Interval, Deep Focus.
   - High-resilience foreground service preventing OS task killer termination.
-  - Causality-based progression tracking.
+  - CoreTier progression, Gravity Heatmap and tag analytics, Google Drive synchronization and quiet-hour notifications.
 
 #### ABILITY: DaoXin (도심 / 道心)
 - **Concept**: East Asian ink-wash aesthetics grounded in Taoist internal discipline and stoic habit cultivation.
 - **Features**:
   - Habit routines conceptualized as martial stages and mental energy cultivation.
   - Constellation mapping and discipline state charts.
-  - Serene minimalist UX rejecting dopamine loops.
+  - Cultivation technique progression, 24 daily Hwadu sayings, 140-character reflections, breathing rituals and optional Drive backup.
+
+---
+
+## 3.4 Public Engineering Projects (separate from consumer products)
+
+- Brain — early R&D and public AI agent harness: https://archive.ryuislabs.com/work/brain/ and https://www.npmjs.com/package/ryuis-brain
+- ryuis-gamecore — published headless deterministic TypeScript ECS, simulation and rollback library (v1.2.0): https://archive.ryuislabs.com/archive/package/ryuis-gamecore/ and https://www.npmjs.com/package/ryuis-gamecore
+- Asharyu Design System — cross-framework design tokens and Web Components: https://archive.ryuislabs.com/work/asharyu-design/ and https://asharyu-design-docs.vercel.app/
 
 ---
 
@@ -90,7 +100,7 @@ A unified design ecosystem examining mastery across divergent philosophical sett
 - **Background**: Software engineer specializing in web application architecture and AI harness engineering.
 - **Multidisciplinary Roots**: Long-term research in meditation, philosophy, cognitive psychology, and economics directly influences the deterministic design of all studio products. Currently expanding into legal frameworks to bridge software mechanics with institutional legitimacy.
 - **Online Links**:
-  - Personal Portfolio & Execution Archive: https://yoonjonglyu.github.io
+  - Personal Portfolio & Execution Archive: https://archive.ryuislabs.com/
   - Google Play Console: https://play.google.com/store/apps/dev?id=7405269184068017564
   - GitHub: https://github.com/yoonjonglyu
 
@@ -105,7 +115,7 @@ A unified design ecosystem examining mastery across divergent philosophical sett
 **A**: Never. All visual calculations for gaze tracking (Focus Vision) and pose estimation (Physical Vision) occur in the volatile memory of the client hardware. Video frames are scrubbed immediately after inference. Only mathematical result vectors are retained.
 
 ### Q3: Is SeedVault safe for storing cryptocurrency seed phrases?
-**A**: Yes. SeedVault is built on the industry-standard Argon2id key derivation function and AES-256-GCM encryption. The application does not declare internet permissions in Android, making remote exfiltration impossible at the application layer.
+**A**: Yes. SeedVault is built on the industry-standard Argon2id key derivation function and AES-256-GCM encryption. The application does not declare internet permissions in Android, reducing exposure to remote network access at the application layer.
 
 ### Q4: How can businesses integrate RyuisLabs verification engines?
 **A**: Institutions such as study centers, premium academies, and fitness studios can license the on-device verification SDK and API to automate student focus verification or member exercise tracking without incurring cloud video bandwidth costs or violating privacy regulations (GDPR/PIPA). Contact `content@ryuislabs.com`.

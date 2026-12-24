@@ -9,23 +9,28 @@ RyuisLabs (류이즈랩스) is a systems engineering studio established in 2026,
 - **Founding Year**: 2026
 - **Official Contact**: `content@ryuislabs.com`
 - **Official Website**: https://ryuislabs.com
-- **Founder Archive**: https://yoonjonglyu.github.io
+- **Founder Archive**: https://archive.ryuislabs.com/
 - **Google Play Developer**: https://play.google.com/store/apps/dev?id=7405269184068017564
 - **Core Motto**:
   - *"Behind every achievement lies an unyielding process."*
   - *"We do not rely on chance. Business success and system execution are both consequences of engineered causality."*
 
-## Flagship System: RYUis : STATUS
-A privacy-preserving state verification engine that objectively measures and proves human focus and execution without surveillance:
+## Flagship R&D: RYUis : STATUS
+An in-development privacy-preserving state verification engine that objectively measures and proves human focus and execution without surveillance:
 - **Module 01 (Focus Vision)**: Eye tracking via front camera calculates Pure Focus Time. Video never leaves the user device.
 - **Module 02 (Physical Vision)**: Pose estimation measures precise joint angles to count verified exercise repetitions instead of self-reporting.
 - **Module 03 (Zero-Knowledge Log)**: Raw video frames are discarded immediately after inference. Only tamper-proof encrypted stat vectors are retained.
 
 ## Product Portfolio & Utilities
-- **SeedVault** (`/landing/seedvault`): Military-grade offline password & seed vault with Argon2id key derivation and AES-256-GCM encryption. Zero network access, biometric lock, zero telemetry. Available on Google Play (`com.ryuislabs.seedvault`).
-- **MemoFlow** (`/landing/memoflow`): Instant single-purpose draft & markdown capture utility with local storage and multi-format export (HTML, Markdown, JSON).
-- **ABILITY: Gravity & Time** (`/landing/ability/gravity-time`): Sci-fi themed focus & pomodoro timer based on deterministic causality and background resilience.
-- **ABILITY: DaoXin** (`/landing/ability/daoxin`): Eastern philosophy and Taoist discipline companion for mental clarity, habit mastery, and internal cultivation.
+- **SeedVault** (`/landing/seedvault`): Paid offline seed and secret vault with Argon2id key derivation, AES-256-GCM, biometric lock, key rotation, and QR backup. Available on Google Play (`com.ryuislabs.seedvault`).
+- **MemoFlow** (`/landing/memoflow`): Local-first six-block planner with IndexedDB, optional Google Drive block sync, rollback snapshots and multi-format export.
+- **ABILITY: Gravity & Time** (`/landing/ability/gravity-time`): Sci-fi focus timer with Classic, Pomodoro, Interval and Deep Focus modes, CoreTier progression, heatmap and background notifications.
+- **ABILITY: DaoXin** (`/landing/ability/daoxin`): Local-first cultivation habit tracker with techniques, four realms, daily Hwadu, reflections and breathing rituals.
+
+## Public Engineering Projects
+- **Brain** (early R&D / open source): Local-first AI agent harness. https://archive.ryuislabs.com/work/brain/ | https://www.npmjs.com/package/ryuis-brain
+- **ryuis-gamecore** (published npm package): Deterministic headless TypeScript game core. https://archive.ryuislabs.com/archive/package/ryuis-gamecore/ | https://www.npmjs.com/package/ryuis-gamecore
+- **Asharyu Design System**: Cross-framework design tokens and Web Components. https://asharyu-design-docs.vercel.app/
 
 ## Detailed Information
 - For complete system architecture, technical specifications, and comprehensive Q&A, read: https://ryuislabs.com/llms-full.txt
