@@ -38,7 +38,7 @@ export interface StandaloneProduct {
   playUrl?: string;
 }
 
-export interface AbilityApp {
+interface AbilityAppSummary {
   slug: string;
   name: string;
   altName?: string;
@@ -47,6 +47,9 @@ export interface AbilityApp {
   lineage: string;
   ref: string;
   accent: string;
+}
+
+export interface AvailableAbilityApp extends AbilityAppSummary {
   status: 'live' | 'beta';
   version?: string;
   pricing?: 'free' | 'paid';
@@ -62,6 +65,12 @@ export interface AbilityApp {
   otherSlug: string;
   otherName: string;
 }
+
+export interface ComingSoonAbilityApp extends AbilityAppSummary {
+  status: 'soon';
+}
+
+export type AbilityApp = AvailableAbilityApp | ComingSoonAbilityApp;
 
 import { Locale, DEFAULT_LOCALE } from './i18n';
 import { PRODUCTS_TRANSLATIONS, getProductsTranslation } from './translations/products';

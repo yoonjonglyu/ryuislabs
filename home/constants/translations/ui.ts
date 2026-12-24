@@ -59,6 +59,7 @@ export interface UiTranslations {
     titleLine2: string;
     desc: string;
     closedBeta: string;
+    comingSoon: string;
     btnDetail: string;
     btnStore: string;
     btnSoon: string;
@@ -141,6 +142,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine2: '도구로 번역합니다.',
       desc: '우주의 물리 법칙이든 도가의 수행이든 — 몰입이 향하는 방향은 다르지만 그 구조는 같습니다. ABILITY는 서로 다른 세계관 위에서, 같은 원리로 작동하는 숙련의 도구들을 만듭니다.',
       closedBeta: 'CLOSED BETA',
+      comingSoon: '출시 예정',
       btnDetail: '자세히 보기 →',
       btnStore: 'Play 스토어',
       btnSoon: '준비 중',
@@ -221,6 +223,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine2: 'into Precise Instruments.',
       desc: 'Whether through astrophysical mechanics or Eastern cultivation—while paths of immersion diverge, their underlying architecture remains invariant. ABILITY builds tools across diverse cosmologies on unified principles.',
       closedBeta: 'CLOSED BETA',
+      comingSoon: 'COMING SOON',
       btnDetail: 'Learn More →',
       btnStore: 'Google Play',
       btnSoon: 'In Development',
@@ -301,6 +304,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine2: '道具へと翻訳する。',
       desc: '宇宙の物理法則であれ、道家の修行であれ — 没入が目指す方向は異なれど、その根底構造は同一です。ABILITYは異なる世界観の上で、同一の原理に従って作動する習練の道具を構築します。',
       closedBeta: 'CLOSED BETA',
+      comingSoon: '公開予定',
       btnDetail: '詳細を見る →',
       btnStore: 'Playストア',
       btnSoon: '準備中',
@@ -381,6 +385,7 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
       titleLine2: '轉譯為精準器具。',
       desc: '無論是天體物理法則或道家精神修煉 — 沉浸的方向或許迥異，其底層結構卻全然相通。ABILITY 於相異的世界觀之上，以相同原則建構淬煉心智的實用器具。',
       closedBeta: 'CLOSED BETA',
+      comingSoon: '即將公開',
       btnDetail: '深入了解 →',
       btnStore: '前往 Play 商店',
       btnSoon: '籌備中',

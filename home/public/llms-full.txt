@@ -85,6 +85,11 @@ A unified design ecosystem examining mastery across divergent philosophical sett
 
 ---
 
+#### ABILITY: LogosPath (Coming soon)
+- **Concept**: A companion for scripture reading, reflection, and daily practice. No release date or store listing announced.
+
+---
+
 ## 3.4 Public Engineering Projects (separate from consumer products)
 
 - Brain — early R&D and public AI agent harness: https://archive.ryuislabs.com/work/brain/ and https://www.npmjs.com/package/ryuis-brain

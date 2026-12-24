@@ -17,8 +17,11 @@ import {
 } from '@/constants/seo';
 
 export function generateStaticParams() {
-  const slugs = ['gravity-time', 'daoxin'];
-  return LOCALES.flatMap((lang) => slugs.map((slug) => ({ lang, slug })));
+  return LOCALES.flatMap((lang) =>
+    getProductsData(lang).abilityAppList
+      .filter((app) => app.status !== 'soon')
+      .map((app) => ({ lang, slug: app.slug }))
+  );
 }
 
 interface AppDetailPageProps {
@@ -31,7 +34,7 @@ export async function generateMetadata({ params }: AppDetailPageProps): Promise<
   const productsData = getProductsData(locale);
   const app = productsData.abilityApps[slug];
 
-  if (!app) {
+  if (!app || app.status === 'soon') {
     return { title: 'App Not Found' };
   }
 
@@ -70,7 +73,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
 
   const app = productsData.abilityApps[slug];
 
-  if (!app) {
+  if (!app || app.status === 'soon') {
     notFound();
   }
 

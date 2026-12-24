@@ -38,6 +38,7 @@ export const SEO_DATA: Record<
       'Gravity Time',
       '그래비티 타임',
       'Daoxin',
+      'LogosPath',
       'Brain',
       'ryuis-gamecore',
       'Asharyu Design System',
@@ -59,7 +60,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabs의 주요 출시 및 개발 제품군에는 무엇이 있나요?',
         answer:
-          '출시 제품은 유료 오프라인 암호화 금고 SeedVault, 로컬 퍼스트 블록형 플래너 MemoFlow, 집중 타이머 ABILITY: Gravity & Time, 습관·수행 앱 ABILITY: DaoXin입니다. 엔지니어링 프로젝트로 초기 개발 중인 Brain, 공개 npm 게임 코어 ryuis-gamecore, Asharyu Design System을 별도로 소개합니다.',
+          '출시 제품은 유료 오프라인 암호화 금고 SeedVault, 로컬 퍼스트 블록형 플래너 MemoFlow, 집중 타이머 ABILITY: Gravity & Time, 습관·수행 앱 ABILITY: DaoXin입니다. 경전 읽기·수행 앱 ABILITY: LogosPath는 공개 예정입니다. 엔지니어링 프로젝트로 초기 개발 중인 Brain, 공개 npm 게임 코어 ryuis-gamecore, Asharyu Design System을 별도로 소개합니다.',
       },
       {
         question: 'RyuisLabs의 비즈니스 모델 및 제휴 형태는 어떻게 되나요?',
@@ -85,6 +86,7 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'LogosPath',
       'Brain',
       'ryuis-gamecore',
       'Asharyu Design System',
@@ -105,7 +107,7 @@ export const SEO_DATA: Record<
       {
         question: 'What applications are included in the RyuisLabs product portfolio?',
         answer:
-          'Released products include the paid offline encrypted vault SeedVault, the local-first block planner MemoFlow, the focus timer ABILITY: Gravity & Time, and the habit and mindfulness app ABILITY: DaoXin. Engineering projects include Brain (early R&D), the published npm library ryuis-gamecore, and Asharyu Design System.',
+          'Released products include the paid offline encrypted vault SeedVault, the local-first block planner MemoFlow, the focus timer ABILITY: Gravity & Time, and the habit and mindfulness app ABILITY: DaoXin. The scripture reading and practice app ABILITY: LogosPath is coming soon. Engineering projects include Brain (early R&D), the published npm library ryuis-gamecore, and Asharyu Design System.',
       },
       {
         question: 'What are the commercial tiers and integration options for RyuisLabs?',
@@ -132,6 +134,7 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'LogosPath',
       'Brain',
       'ryuis-gamecore',
       'Asharyu Design System',
@@ -151,7 +154,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabsが提供する主な製品ラインナップは何ですか？',
         answer:
-          '公開済み製品には有料オフライン暗号化保管庫 SeedVault、ローカルファーストのブロック型プランナー MemoFlow、集中タイマー ABILITY: Gravity & Time、習慣・修行アプリ ABILITY: DaoXin があります。開発初期の Brain、公開 npm ライブラリ ryuis-gamecore、Asharyu Design System はエンジニアリングプロジェクトとして紹介します。',
+          '公開済み製品には有料オフライン暗号化保管庫 SeedVault、ローカルファーストのブロック型プランナー MemoFlow、集中タイマー ABILITY: Gravity & Time、習慣・修行アプリ ABILITY: DaoXin があります。経典読解・実践アプリ ABILITY: LogosPath は公開予定です。開発初期の Brain、公開 npm ライブラリ ryuis-gamecore、Asharyu Design System はエンジニアリングプロジェクトとして紹介します。',
       },
     ],
   },
@@ -172,6 +175,7 @@ export const SEO_DATA: Record<
       'MemoFlow',
       'Gravity Time',
       'DaoXin',
+      'LogosPath',
       'Brain',
       'ryuis-gamecore',
       'Asharyu Design System',
@@ -191,7 +195,7 @@ export const SEO_DATA: Record<
       {
         question: 'RyuisLabs 旗下有哪些核心產品？',
         answer:
-          '已推出的產品包括付費離線加密保險庫 SeedVault、本機優先區塊式規劃工具 MemoFlow、專注計時器 ABILITY: Gravity & Time，以及習慣與正念工具 ABILITY: DaoXin。工程專案另包括研發初期的 Brain、已發布的 npm 函式庫 ryuis-gamecore 與 Asharyu Design System。',
+          '已推出的產品包括付費離線加密保險庫 SeedVault、本機優先區塊式規劃工具 MemoFlow、專注計時器 ABILITY: Gravity & Time，以及習慣與正念工具 ABILITY: DaoXin。經典閱讀與修行 App ABILITY: LogosPath 即將公開。工程專案另包括研發初期的 Brain、已發布的 npm 函式庫 ryuis-gamecore 與 Asharyu Design System。',
       },
     ],
   },

@@ -155,6 +155,7 @@ ryuislabs/
 1. **ABILITY Series**:
    - `ABILITY: Gravity & Time`: 딥 그레이 SF 테마, 클래식/포모도로/인터벌/딥 포커스 4모드, CoreTier, Gravity Heatmap 및 백그라운드 알림.
    - `ABILITY: DaoXin (도심)`: 수묵화·서예 질감, 일상 습관의 정신 수행화, 공법·경지 성장, 일일 화두, 수행록 및 호흡 리추얼.
+   - `ABILITY: LogosPath`: 경전 읽기와 수행을 잇는 앱 (공개 예정, 상세 페이지·스토어 링크·출시일 미게시).
 2. **Standalone Utilities**:
    - `MemoFlow`: 6종 블록의 로컬 퍼스트 플래너, IndexedDB, 선택적 Google Drive 동기화, 복구 스냅샷, 다중 포맷 익스포트.
    - `SeedVault`: Argon2id + AES-256-GCM 기반 유료 오프라인 암호화 금고, 생체 인증·키 회전·QR 백업 (Google Play 출시 완료: `com.ryuislabs.seedvault`).

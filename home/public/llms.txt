@@ -27,6 +27,8 @@ An in-development privacy-preserving state verification engine that objectively 
 - **ABILITY: Gravity & Time** (`/landing/ability/gravity-time`): Sci-fi focus timer with Classic, Pomodoro, Interval and Deep Focus modes, CoreTier progression, heatmap and background notifications.
 - **ABILITY: DaoXin** (`/landing/ability/daoxin`): Local-first cultivation habit tracker with techniques, four realms, daily Hwadu, reflections and breathing rituals.
 
+- **ABILITY: LogosPath (Coming soon)**: Scripture reading and daily practice. No release date or store listing announced.
+
 ## Public Engineering Projects
 - **Brain** (early R&D / open source): Local-first AI agent harness. https://archive.ryuislabs.com/work/brain/ | https://www.npmjs.com/package/ryuis-brain
 - **ryuis-gamecore** (published npm package): Deterministic headless TypeScript game core. https://archive.ryuislabs.com/archive/package/ryuis-gamecore/ | https://www.npmjs.com/package/ryuis-gamecore

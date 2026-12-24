@@ -71,8 +71,8 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
         '@type': 'ListItem',
         position: index + 1,
         name: app.name,
-        description: app.tagline,
-        url: `${SITE_URL}/${locale}/landing/ability/${app.slug}`,
+        description: app.status === 'soon' ? app.desc : app.tagline,
+        ...(app.status !== 'soon' && { url: `${SITE_URL}/${locale}/landing/ability/${app.slug}` }),
       })),
     },
   };
@@ -113,7 +113,7 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
             {productsData.abilityAppList.map((app) => (
               <div
                 key={app.slug}
-                className={`${styles.card} ${app.status === 'beta' ? styles.cardBeta : ''}`}
+                className={`${styles.card} ${app.status !== 'live' ? styles.cardBeta : ''}`}
                 style={{ ['--accent' as string]: app.accent }}
               >
                 <div className={styles.cardTop}>
@@ -122,7 +122,7 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                     <span className={`${styles.rating} ${styles.mono}`}>{ui.landing.available}</span>
                   ) : (
                     <span className={`${styles.soonBadge} ${styles.mono}`}>
-                      {ui.abilityHub.closedBeta}
+                      {app.status === 'soon' ? ui.abilityHub.comingSoon : ui.abilityHub.closedBeta}
                     </span>
                   )}
                 </div>
@@ -133,14 +133,17 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                 </h3>
                 <p className={styles.lineage}>{app.lineage}</p>
                 <p className={styles.tagline}>{app.tagline}</p>
+                {app.status === 'soon' && <p className={styles.tagline}>{app.desc}</p>}
 
                 <div className={styles.cardActions}>
-                  <Link
-                    href={`/${locale}/landing/ability/${app.slug}`}
-                    className={`${styles.cardBtn} ${styles.cardBtnPrimary} ${styles.mono}`}
-                  >
-                    {ui.abilityHub.btnDetail}
-                  </Link>
+                  {app.status !== 'soon' && (
+                    <Link
+                      href={`/${locale}/landing/ability/${app.slug}`}
+                      className={`${styles.cardBtn} ${styles.cardBtnPrimary} ${styles.mono}`}
+                    >
+                      {ui.abilityHub.btnDetail}
+                    </Link>
+                  )}
                   {app.status === 'live' && app.playUrl ? (
                     <a
                       href={app.playUrl}
@@ -150,11 +153,11 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                     >
                       {ui.abilityHub.btnStore}
                     </a>
-                  ) : (
+                  ) : app.status === 'beta' ? (
                     <span className={`${styles.cardBtn} ${styles.cardBtnDisabled} ${styles.mono}`}>
                       {ui.abilityHub.btnSoon}
                     </span>
-                  )}
+                  ) : null}
                 </div>
               </div>
             ))}
