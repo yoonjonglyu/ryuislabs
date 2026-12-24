@@ -121,7 +121,7 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                   {app.status === 'live' ? (
                     <span className={`${styles.rating} ${styles.mono}`}>{ui.landing.available}</span>
                   ) : (
-                    <span className={`${styles.soonBadge} ${styles.mono}`}>
+                    <span className={`${styles.betaBadge} ${styles.mono}`}>
                       {app.status === 'soon' ? ui.abilityHub.comingSoon : ui.abilityHub.closedBeta}
                     </span>
                   )}
@@ -133,32 +133,32 @@ export default async function AbilityHub({ params }: AbilityHubProps) {
                 </h3>
                 <p className={styles.lineage}>{app.lineage}</p>
                 <p className={styles.tagline}>{app.tagline}</p>
-                {app.status === 'soon' && <p className={styles.tagline}>{app.desc}</p>}
+                {app.status === 'soon' && <p className={styles.desc}>{app.desc}</p>}
 
-                <div className={styles.cardActions}>
-                  {app.status !== 'soon' && (
+                {app.status !== 'soon' && (
+                  <div className={styles.cardActions}>
                     <Link
                       href={`/${locale}/landing/ability/${app.slug}`}
-                      className={`${styles.cardBtn} ${styles.cardBtnPrimary} ${styles.mono}`}
+                      className={`${styles.btn} ${styles.btnPrimary} ${styles.mono}`}
                     >
                       {ui.abilityHub.btnDetail}
                     </Link>
-                  )}
-                  {app.status === 'live' && app.playUrl ? (
-                    <a
-                      href={app.playUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`${styles.cardBtn} ${styles.cardBtnGhost} ${styles.mono}`}
-                    >
-                      {ui.abilityHub.btnStore}
-                    </a>
-                  ) : app.status === 'beta' ? (
-                    <span className={`${styles.cardBtn} ${styles.cardBtnDisabled} ${styles.mono}`}>
-                      {ui.abilityHub.btnSoon}
-                    </span>
-                  ) : null}
-                </div>
+                    {app.status === 'live' && app.playUrl ? (
+                      <a
+                        href={app.playUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}
+                      >
+                        {ui.abilityHub.btnStore}
+                      </a>
+                    ) : (
+                      <span className={`${styles.btn} ${styles.btnDisabled} ${styles.mono}`}>
+                        {ui.abilityHub.btnSoon}
+                      </span>
+                    )}
+                  </div>
+                )}
               </div>
             ))}
           </div>

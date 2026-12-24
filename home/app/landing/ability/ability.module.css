@@ -216,6 +216,12 @@
   overflow-wrap: break-word;
 }
 
+.altName {
+  color: var(--text-dim);
+  font-size: 0.78em;
+  font-weight: 500;
+}
+
 .tagline {
   font-size: 13.5px;
   color: var(--text);
