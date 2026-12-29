@@ -1,47 +1,39 @@
 # RyuisLabs
 
-> Deterministic Systems Engineering Studio · On-Device AI Vision & Privacy-Preserving State Verification
+> Independent systems engineering studio: useful software, open-source developer tools and privacy-oriented research.
 
-RyuisLabs (류이즈랩스) is a systems engineering studio established in 2026, founded and operated by ryuis in Seoul, South Korea. We reject randomness, superficial trends, and emotional vagueness, focusing on causality-driven software architecture, zero-knowledge principles, and on-device machine intelligence.
+RyuisLabs was founded in Seoul, South Korea, in 2026. Its founder uses two identities: **ISA** (personal and developer identity) and **Ryuis** (entrepreneur and innovator identity).
 
-## Core Identity & Philosophy
-- **Founder & Systems Engineer**: ryuis (Seoul, South Korea)
-- **Founding Year**: 2026
-- **Official Contact**: `content@ryuislabs.com`
-- **Official Website**: https://ryuislabs.com
-- **Founder Archive**: https://archive.ryuislabs.com/
-- **Google Play Developer**: https://play.google.com/store/apps/dev?id=7405269184068017564
-- **Core Motto**:
-  - *"Behind every achievement lies an unyielding process."*
-  - *"We do not rely on chance. Business success and system execution are both consequences of engineered causality."*
+## Official navigation
+- [English home](https://ryuislabs.com/en)
+- [한국어](https://ryuislabs.com/ko)
+- [日本語](https://ryuislabs.com/ja)
+- [繁體中文](https://ryuislabs.com/zh-TW)
+- [Product catalog](https://ryuislabs.com/en/landing)
+- [Open engineering: ISA and Ryuis](https://ryuislabs.com/en/landing/open-source)
+- [ABILITY series](https://ryuislabs.com/en/landing/ability)
+- [Founder archive](https://archive.ryuislabs.com/)
+- [GitHub](https://github.com/yoonjonglyu)
+- [Google Play developer](https://play.google.com/store/apps/dev?id=7405269184068017564)
 
-## Flagship R&D: RYUis : STATUS
-An in-development privacy-preserving state verification engine that objectively measures and proves human focus and execution without surveillance:
-- **Module 01 (Focus Vision)**: Eye tracking via front camera calculates Pure Focus Time. Video never leaves the user device.
-- **Module 02 (Physical Vision)**: Pose estimation measures precise joint angles to count verified exercise repetitions instead of self-reporting.
-- **Module 03 (Zero-Knowledge Log)**: Raw video frames are discarded immediately after inference. Only tamper-proof encrypted stat vectors are retained.
+## Products
+- [SeedVault](https://ryuislabs.com/en/landing/seedvault): Paid encrypted offline-oriented vault; biometric unlock, encrypted backup and recovery. Confirm store version and device compatibility before relying on features.
+- [MemoFlow](https://ryuislabs.com/en/landing/memoflow): Local-first block planner, optional Google Drive synchronization, export and history.
+- [ABILITY: Gravity & Time](https://ryuislabs.com/en/landing/ability/gravity-time): Classic, Pomodoro, Interval and Deep Focus timer, tags, history and progression.
+- [ABILITY: DaoXin](https://ryuislabs.com/en/landing/ability/daoxin): Cultivation habit tracker, daily Hwadu, breathing and reflection.
+- LogosPath: Scripture reading and practice; release preparation, not general availability.
 
-## Product Portfolio & Utilities
-- **SeedVault** (`/landing/seedvault`): Paid offline seed and secret vault with Argon2id key derivation, AES-256-GCM, biometric lock, key rotation, and QR backup. Available on Google Play (`com.ryuislabs.seedvault`).
-- **MemoFlow** (`/landing/memoflow`): Local-first six-block planner with IndexedDB, optional Google Drive block sync, rollback snapshots and multi-format export.
-- **ABILITY: Gravity & Time** (`/landing/ability/gravity-time`): Sci-fi focus timer with Classic, Pomodoro, Interval and Deep Focus modes, CoreTier progression, heatmap and background notifications.
-- **ABILITY: DaoXin** (`/landing/ability/daoxin`): Local-first cultivation habit tracker with techniques, four realms, daily Hwadu, reflections and breathing rituals.
+## Open engineering
+- Ryuis: [Brain](https://github.com/yoonjonglyu/brain), [Asharyu Design System](https://github.com/yoonjonglyu/asharyu-design-public), [ryuis-gamecore](https://github.com/yoonjonglyu/gamecore).
+- [Brain development chronicle (Korean, read-only)](https://docs.google.com/document/d/1wH_1kSzZsLJmFrszp4RmrccIWiiH4p_7/edit): Architecture history, early prototype self-improvement experiments (later identified as RSI) and later RSI milestones.
+- ISA: [ISA Auth](https://github.com/yoonjonglyu/isa-auth), [isa-util](https://github.com/yoonjonglyu/util-helper), [Custom Swipe](https://github.com/yoonjonglyu/custom-swipe), [React TomatoTalk](https://github.com/yoonjonglyu/react-tomato-talk).
+- ISA-linked research: [OnlyOne](https://github.com/yoonjonglyu/onlyone), design stage only.
+- [Asharyu documentation](https://docs.ryuislabs.com/), [free blocks](https://docs.ryuislabs.com/blocks/), [Storybook](https://docs.ryuislabs.com/storybook/). AI Command PRO is coming soon; payment/download availability is not implied.
 
-- **ABILITY: LogosPath (Coming soon)**: Scripture reading and daily practice. No release date or store listing announced.
+STATUS is a development preview that visualizes real-world effort as changing state estimates based on events and time. Its founding philosophy is that life is a game whose meaning lies in the process, not the outcome: even as AI performs work, human learning, training and growth still hold value. It aims to make the record of genuine effort a basis for trust, mutual learning, teaching and growth. Self-reported (L1) and device-observed (L2) records are distinguished. Real-world accuracy and independent verification remain under evaluation; general access and payments are disabled.
 
-## Public Engineering Projects
-- **Brain** (early R&D / open source): Local-first AI agent harness. https://archive.ryuislabs.com/work/brain/ | https://www.npmjs.com/package/ryuis-brain
-- **ryuis-gamecore** (published npm package): Deterministic headless TypeScript game core. https://archive.ryuislabs.com/archive/package/ryuis-gamecore/ | https://www.npmjs.com/package/ryuis-gamecore
-- **Asharyu Design System**: Cross-framework design tokens and Web Components. https://asharyu-design-docs.vercel.app/
-
-## Detailed Information
-- For complete system architecture, technical specifications, and comprehensive Q&A, read: https://ryuislabs.com/llms-full.txt
-
-## Key URLs
-- Home: https://ryuislabs.com/ko (Korean), https://ryuislabs.com/en (English), https://ryuislabs.com/ja (Japanese), https://ryuislabs.com/zh-TW (Traditional Chinese)
-- Product Catalog: https://ryuislabs.com/ko/landing
-- ABILITY Series Hub: https://ryuislabs.com/ko/landing/ability
-- SeedVault: https://ryuislabs.com/ko/landing/seedvault
-- MemoFlow: https://ryuislabs.com/ko/landing/memoflow
-- Gravity Time: https://ryuislabs.com/ko/landing/ability/gravity-time
-- DaoXin: https://ryuislabs.com/ko/landing/ability/daoxin
+## Further reading
+- [Detailed knowledge base](https://ryuislabs.com/llms-full.txt)
+- [Sitemap](https://ryuislabs.com/sitemap.xml)
+- [Robots](https://ryuislabs.com/robots.txt)
+- Contact: content@ryuislabs.com

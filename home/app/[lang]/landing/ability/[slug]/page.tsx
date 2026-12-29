@@ -1,3 +1,4 @@
+import ProductExhibition from '@/components/products/ProductExhibition';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -13,7 +14,6 @@ import {
   getAlternateLanguages,
   getBreadcrumbSchema,
   getSoftwareApplicationSchema,
-  getFaqSchema,
 } from '@/constants/seo';
 
 export function generateStaticParams() {
@@ -90,7 +90,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
     {
       name: app.name,
       description: app.intro,
-      operatingSystem: 'Android',
+      operatingSystem: 'Android, Web',
       applicationCategory: 'ProductivityApplication',
       playUrl: app.playUrl,
       pricing: app.pricing,
@@ -101,18 +101,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
     pageUrl
   );
 
-  const appFaqSchema = getFaqSchema([
-    {
-      question: ui.detail.faqPurpose,
-      answer: `${app.lineage}. ${app.intro} ${app.features.map((f) => `${f.title}: ${f.desc}`).join(' ')}`,
-    },
-    {
-      question: ui.detail.faqInstall,
-      answer: ui.detail.faqInstallAnswer,
-    },
-  ]);
-
-  const jsonLd = [breadcrumbSchema, softwareSchema, appFaqSchema];
+  const jsonLd = [breadcrumbSchema, softwareSchema];
 
   return (
     <div className={styles.page} style={{ ['--accent' as string]: app.accent }}>
@@ -131,6 +120,9 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
         locale={locale}
       />
 
+      {slug === 'daoxin' || slug === 'gravity-time' ? (
+        <ProductExhibition product={app} kind={slug} locale={locale} />
+      ) : <>
       <section className={`${styles.hero} ${styles.wrap}`}>
         <div className={styles.heroHead}>
           <div className={`${styles.refRow} ${styles.mono}`}>
@@ -194,7 +186,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
         <section className={`${styles.wrap} ${styles.shotSection}`}>
           <Reveal>
             <div className={`${styles.eyebrow} ${styles.mono}`}>{ui.detail.screenshots}</div>
-            <div className={styles.shotRow}>
+            <div className={styles.shotRow} tabIndex={0} role="region" aria-label={ui.detail.screenshots}>
               {app.screenshots.map((src, i) => (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
@@ -209,6 +201,8 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
           </Reveal>
         </section>
       )}
+
+      </>}
 
       <section className={`${styles.wrap} ${styles.section}`}>
         <Reveal className={styles.crossCard}>

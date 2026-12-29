@@ -1,5 +1,6 @@
+import ProductExhibition from '@/components/products/ProductExhibition';
 import VaultGuide from '@/components/seedvault/VaultGuide';
-import { vaultCopy } from '@/constants/translations/vault';
+import { vaultCopy, vaultScreenshotCopy } from '@/constants/translations/vault';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -15,7 +16,6 @@ import {
   getAlternateLanguages,
   getBreadcrumbSchema,
   getSoftwareApplicationSchema,
-  getFaqSchema,
 } from '@/constants/seo';
 
 export function generateStaticParams() {
@@ -88,7 +88,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
     {
       name: product.name,
       description: product.intro,
-      operatingSystem: 'Android',
+      operatingSystem: slug === 'memoflow' ? 'Android, Web': 'Android',
       applicationCategory: slug === 'seedvault' ? 'SecurityApplication' : 'ProductivityApplication',
       playUrl: product.playUrl,
       pricing: product.pricing,
@@ -99,18 +99,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
     pageUrl
   );
 
-  const productFaqSchema = getFaqSchema([
-    {
-      question: ui.detail.faqPurpose,
-      answer: `${product.intro} ${product.features.map((f) => `${f.title}: ${f.desc}`).join(' ')}`,
-    },
-    {
-      question: ui.detail.faqData,
-      answer: product.slug === 'memoflow' ? product.features[1].desc + ' ' + product.features[2].desc : product.features[0].desc + ' ' + product.features[1].desc,
-    },
-  ]);
-
-  const jsonLd = [breadcrumbSchema, softwareSchema, productFaqSchema];
+  const jsonLd = [breadcrumbSchema, softwareSchema];
 
   return (
     <div className={styles.page} style={{ ['--accent' as string]: product.accent }}>
@@ -128,7 +117,10 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
         locale={locale}
       />
 
-      <section className={`${styles.hero} ${styles.wrap}`}>
+      {slug === 'memoflow' ? (
+        <ProductExhibition product={product} kind="memoflow" locale={locale} />
+      ) : <>
+      <section className={`${styles.hero} ${styles.wrap} ${slug === 'seedvault' ? styles.vaultHero : ''}`}>
         <div className={styles.heroHead}>
           <div className={`${styles.refRow} ${styles.mono}`}>
             <span>{product.ref}</span>
@@ -185,6 +177,12 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
             </Link>
           </div>
         </div>
+        {slug === 'seedvault' && (
+          <div className={styles.vaultHeroArt} aria-hidden="true">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/products/seedvault/seedvault.png" alt="" width={1024} height={1024} />
+          </div>
+        )}
       </section>
 
       {slug === 'seedvault' && (
@@ -208,21 +206,24 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
         <section className={`${styles.wrap} ${styles.shotSection}`}>
           <Reveal>
             <div className={`${styles.eyebrow} ${styles.mono}`}>{ui.detail.screenshots}</div>
-            <div className={styles.shotRow}>
+            <div className={slug === 'seedvault' ? styles.vaultShotRow : styles.shotRow} tabIndex={0} role="region" aria-label={ui.detail.screenshots}>
               {product.screenshots.map((src, i) => (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   key={i}
                   src={src}
-                  alt={`${product.name} screenshot ${i + 1}`}
-                  className={styles.shot}
+                  alt={slug === 'seedvault' ? vaultScreenshotCopy[locale].alt[i] ?? product.name : product.name + ' screenshot ' + (i + 1)}
+                  className={slug === 'seedvault' ? styles.vaultShot : styles.shot}
                   loading="lazy"
                 />
               ))}
             </div>
+            {slug === 'seedvault' && <p className={styles.vaultShotNote}>{vaultScreenshotCopy[locale].note}</p>}
           </Reveal>
         </section>
       )}
+
+      </>}
 
       <footer className={`${styles.wrap} ${styles.footer} ${styles.mono}`}>
         <div>

@@ -94,14 +94,14 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     hero: {
       terminalTitle: 'TERMINAL // SYSTEM_INIT',
       badge: 'ESTABLISHED 2026 · SYSTEM ARCHITECTURE',
-      ctaExplore: '제품 살펴보기 — RYUis : STATUS',
+      ctaExplore: '플래그십 살펴보기 — RYUis : STATUS',
       ctaInquire: '비즈니스 문의',
     },
     status: {
       badge: 'RYUis : STATUS / 개발 중인 플래그십',
       title: '감시 없이 증명하는,',
       titleSub: '프라이버시 보존형 상태창',
-      desc: '온디바이스 AI 비전이 시선과 관절 움직임을 기기 안에서만 분석하고, 원본 영상은 즉시 폐기합니다. 남는 건 조작 불가능한 암호화 스탯뿐 — 얼굴도, 방 안 풍경도 서버로 나가지 않습니다.',
+      desc: '인생은 게임이다. 그 의미는 결과가 아닌 과정에 있다. AI가 인간의 일을 대신하는 시대에도, 스스로 배우고 단련하며 성장하는 과정의 가치는 사라지지 않습니다. STATUS는 현실에서 쌓아온 노력과 역량을 기록하고, 그것을 신뢰의 근거로 삼아 서로 배우고 가르치며 성장하는 세계를 지향합니다. 누구나 자신의 삶을 주도하고, 각자의 방식으로 성장할 수 있도록. 스탯은 고정된 점수가 아닌 행동과 시간에 따라 변하는 상태의 추정치입니다.',
     },
     founder: {
       badge: 'OPERATOR PROFILE',
@@ -180,9 +180,9 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     },
     status: {
       badge: 'RYUis : STATUS / Flagship in development',
-      title: 'Tamper-Proof Verification,',
+      title: 'Prove effort without surveillance,',
       titleSub: 'Privacy-Preserving Status HUD',
-      desc: 'On-device AI vision analyzes gaze and kinematic movement strictly inside the device, purging raw footage instantly. Only immutable encrypted metrics remain—zero facial or background telemetry ever leaves the hardware.',
+      desc: 'Life is a game. Its meaning lies in the process, not the outcome. Even in an age when AI carries out human work, the value of learning, training and growing for ourselves does not disappear. STATUS records real-world effort and skills, aiming for a world where that evidence builds trust and people learn from, teach and grow alongside one another. So everyone can lead their own life and grow in their own way. Stats are estimates of states that change with action and time, not fixed scores.',
     },
     founder: {
       badge: 'OPERATOR PROFILE',
@@ -256,14 +256,14 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     hero: {
       terminalTitle: 'TERMINAL // SYSTEM_INIT',
       badge: 'ESTABLISHED 2026 · SYSTEM ARCHITECTURE',
-      ctaExplore: '製品を見る — RYUis : STATUS',
+      ctaExplore: '旗艦プロジェクトを見る — RYUis : STATUS',
       ctaInquire: 'ビジネスお問い合わせ',
     },
     status: {
       badge: 'RYUis : STATUS / 開発中の旗艦プロジェクト',
       title: '監視を伴わずに証明する、',
       titleSub: 'プライバシー保護型ステータスHUD',
-      desc: 'オンデバイスAIビジョンが視線と骨格動作を端末内のみで解析し、元映像は即時破棄。残るのは改ざん不可能な暗号化統計値のみ — 顔や室内の様子がサーバーへ送信されることは一切ありません。',
+      desc: '人生はゲームである。その意味は結果ではなく、過程にある。AIが人間の仕事を担う時代でも、自ら学び、鍛え、成長する過程の価値は失われません。STATUSは現実で積み重ねた努力と能力を記録し、それを信頼の根拠として、互いに学び、教え、成長できる世界を目指します。誰もが自分の人生の主導権を持ち、それぞれの方法で成長できるように。ステータスは固定された点数ではなく、行動と時間で変化する状態の推定値です。',
     },
     founder: {
       badge: 'OPERATOR PROFILE',
@@ -337,14 +337,14 @@ export const UI_TRANSLATIONS: Record<Locale, UiTranslations> = {
     hero: {
       terminalTitle: 'TERMINAL // SYSTEM_INIT',
       badge: 'ESTABLISHED 2026 · SYSTEM ARCHITECTURE',
-      ctaExplore: '探索旗艦模組 — RYUis : STATUS',
+      ctaExplore: '探索旗艦專案 — RYUis : STATUS',
       ctaInquire: '商務合作洽詢',
     },
     status: {
       badge: 'RYUis : STATUS / 開發中的旗艦專案',
-      title: '無侵入式客觀證明，',
+      title: '不需監視，也能呈現努力，',
       titleSub: '隱私保護型狀態儀表板',
-      desc: '本機端 AI 視覺演算僅於設備內部解析視線與肢體骨架運動，原始影像即刻銷毀。僅保留不可篡改之加密統計指標 — 面容與私人空間畫面絕不上傳至伺服器。',
+      desc: '人生是一場遊戲，其意義在於過程，而非結果。即使在 AI 能代替人類工作的時代，親自學習、鍛鍊與成長的過程仍有其價值。STATUS 記錄現實中累積的努力和能力，以此作為信任的基礎，期望打造彼此學習、教導並共同成長的世界。讓每個人都能主導自己的人生，以各自的方式成長。數值是隨行動與時間變化的狀態估計，而非固定分數。',
     },
     founder: {
       badge: 'OPERATOR PROFILE',

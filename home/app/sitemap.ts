@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }[] = [
     { path: '', priority: 1.0, changeFrequency: 'weekly' },
     { path: '/landing', priority: 0.9, changeFrequency: 'weekly' },
+    { path: '/landing/open-source', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/landing/ability', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/landing/seedvault', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/landing/memoflow', priority: 0.8, changeFrequency: 'monthly' },

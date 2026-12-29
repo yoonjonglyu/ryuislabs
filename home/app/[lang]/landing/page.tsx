@@ -5,7 +5,7 @@ import SubHeader from '@/components/common/SubHeader';
 import Reveal from '@/components/common/Reveal';
 import { LOCALES, normalizeLocale } from '@/constants/i18n';
 import { getProductsData } from '@/constants/products';
-import { getEngineeringProjects } from '@/constants/translations/projects';
+import { OPEN_COPY, OPEN_PROJECTS } from '@/constants/opensource';
 import { getCompanyTranslation } from '@/constants/translations/company';
 import { getUiTranslations } from '@/constants/translations/ui';
 import { SITE_URL, getAlternateLanguages, getBreadcrumbSchema } from '@/constants/seo';
@@ -50,7 +50,7 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
   const { lang } = await params;
   const locale = normalizeLocale(lang);
   const productsData = getProductsData(locale);
-  const engineeringProjects = getEngineeringProjects(locale);
+  const openSource = OPEN_COPY[locale];
   const companyData = getCompanyTranslation(locale);
   const ui = getUiTranslations(locale);
 
@@ -183,30 +183,17 @@ export default async function ProductsLanding({ params }: ProductsLandingProps) 
         <Reveal>
           <h2 className={styles.sectionTitle}>{ui.landing.engineeringTitle}</h2>
           <p className={styles.sectionDescription}>{ui.landing.engineeringDesc}</p>
-          <div className={styles.cardGrid}>
-            {engineeringProjects.map((project) => (
-              <article
-                key={project.key}
-                className={styles.card}
-                style={{ ['--accent' as string]: project.accent }}
-              >
-                <div className={styles.cardTop}>
-                  <span className={`${styles.ref} ${styles.mono}`}>{project.status}</span>
-                </div>
-                <h3>{project.name}</h3>
-                <p className={styles.tagline}>{project.tagline}</p>
-                <p className={styles.desc}>{project.desc}</p>
-                <div className={styles.projectLinks}>
-                  <a href={project.archive} target="_blank" rel="noopener noreferrer" className={`${styles.projectLink} ${styles.mono}`}>
-                    {ui.landing.viewProject}
-                  </a>
-                  <a href={project.href} target="_blank" rel="noopener noreferrer" className={`${styles.projectLink} ${styles.mono}`}>
-                    {ui.landing.viewProjectSite}
-                  </a>
-                </div>
-              </article>
-            ))}
-          </div>
+
+          <Link href={'/'+locale+'/landing/open-source'} className={styles.openSourceEntry}>
+            <div>
+              <div className={styles.openSourceKicker}>OPEN ENGINEERING / {String(OPEN_PROJECTS.length).padStart(2,'0')}</div>
+              <h3>{openSource.title}</h3>
+              <p>{openSource.intro}</p>
+              <div className={styles.openSourceTags}><span>Ryuis / Brain</span><span>Ryuis / Asharyu</span><span>ISA / Auth</span><span>ISA / Util</span></div>
+            </div>
+            <div className={styles.openSourceArt} aria-hidden="true"><strong>OSS</strong><i/></div>
+            <span className={styles.openSourceCta}>{openSource.openAll} &#8599;</span>
+          </Link>
         </Reveal>
       </section>
 

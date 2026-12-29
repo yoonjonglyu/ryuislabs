@@ -353,3 +353,14 @@
     gap: 12px;
   }
 }
+/* Screenshot exhibition: accessible, product-accent scroll affordance. */
+.shotRow {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent, #3d8bff) 65%, #72879c) #202833;
+  padding-bottom: 18px;
+  overscroll-behavior-inline: contain;
+}
+.shotRow::-webkit-scrollbar { height: 8px; }
+.shotRow::-webkit-scrollbar-track { background: #202833; border-radius: 999px; }
+.shotRow::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--accent, #3d8bff) 65%, #72879c); border: 1px solid #202833; border-radius: 999px; }
+.shotRow:focus-visible { outline: 2px solid var(--accent, #3d8bff); outline-offset: 4px; }

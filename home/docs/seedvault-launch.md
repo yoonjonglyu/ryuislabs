@@ -100,3 +100,11 @@ full production vault. Do not depict actual seed phrases, keys or device data.
 | 3 | 암호화된 항목을 QR로 | Export an encrypted item as QR | 暗号化した項目をQRで | 以 QR 碼匯出加密資料 |
 | 4 | 금고 전체를 파일로 백업 | Back up the whole vault | 保管庫全体をバックアップ | 備份整個保險庫 |
 | 5 | 바꾸기 전에 복구 확인 | Check recovery before switching devices | 機種変更の前に復元を確認 | 換裝置前確認還原 |
+
+
+### Biometric fallback, storefront text (four languages)
+
+- KO: 지원되는 Android 기기에서 선택형 생체 인증으로 간편하게 잠금을 해제할 수 있습니다. 생체 인증을 사용할 수 없거나 변경된 경우에는 마스터 비밀번호를 사용하세요. 생체 인증은 백업과 마스터 비밀번호를 대신하지 않습니다.
+- EN: On supported Android devices, enable optional biometric unlock. If biometrics are unavailable or the device credential changes, use your master password. Biometrics do not replace a backup or your master password.
+- JA: 対応するAndroid端末では、オプションの生体認証でロックを解除できます。生体認証が利用できない、または端末の認証情報が変わった場合は、マスターパスワードを使用してください。生体認証はバックアップやマスターパスワードの代わりにはなりません。
+- ZH-TW: 支援的 Android 裝置可選用生物辨識解鎖。若無法使用生物辨識或裝置憑證變更，請使用主密碼。生物辨識不能取代備份或主密碼。

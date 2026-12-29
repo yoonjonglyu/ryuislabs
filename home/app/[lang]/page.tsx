@@ -15,7 +15,6 @@ import {
   getOrganizationSchema,
   getWebsiteSchema,
   getFaqSchema,
-  getSoftwareApplicationSchema,
 } from '@/constants/seo';
 
 export function generateStaticParams() {
@@ -32,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const data = SEO_DATA[locale];
 
   return {
-    title: data.title,
+    title: { absolute: data.title },
     description: data.description,
     keywords: data.keywords,
     alternates: {
@@ -59,22 +58,7 @@ export default async function Page({ params }: PageProps) {
   const organizationSchema = getOrganizationSchema();
   const websiteSchema = getWebsiteSchema(locale);
   const faqSchema = getFaqSchema(SEO_DATA[locale].faq);
-  const flagshipSoftwareSchema = getSoftwareApplicationSchema(
-    {
-      name: 'RYUis : STATUS',
-      description:
-        'Privacy-preserving state verification engine using on-device AI vision to objectively prove focus and physical training without surveillance.',
-      applicationCategory: 'HealthAndFitnessApplication',
-      features: [
-        { title: 'Focus Vision', desc: 'Eye tracking pure focus time computation' },
-        { title: 'Physical Vision', desc: 'Pose estimation joint angle repetition counting' },
-        { title: 'Zero-Knowledge Log', desc: 'Immediate video deletion with signed stat preservation' },
-      ],
-    },
-    `${SITE_URL}/${locale}`
-  );
-
-  const jsonLd = [organizationSchema, websiteSchema, flagshipSoftwareSchema, faqSchema];
+  const jsonLd = [organizationSchema, websiteSchema, faqSchema];
 
   return (
     <div className={styles.page}>

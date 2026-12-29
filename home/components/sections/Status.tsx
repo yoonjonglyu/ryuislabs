@@ -11,6 +11,7 @@ interface StatusProps {
 export function Status({ locale = DEFAULT_LOCALE }: StatusProps) {
   const companyData = getCompanyTranslation(locale);
   const ui = getUiTranslations(locale);
+  const researchNote = ({"ko":"개발 프리뷰 · 자가 기록(L1)과 기기 관측(L2)을 구분합니다. 실제 측정 정확도와 독립 검증은 검증 중이며 결제는 비활성 상태입니다.","en":"Development preview · Self-reported (L1) and device-observed (L2) records are distinguished. Real-world accuracy and independent verification remain under evaluation; payments are disabled.","ja":"開発プレビュー · 自己申告（L1）と端末による観測（L2）を区別します。実環境の測定精度と独立検証は評価中で、決済は無効です。","zh-TW":"開發預覽 · 區分自行申報（L1）與裝置觀測（L2）。實際測量準確度與獨立驗證仍在評估，付款功能尚未啟用。"})[locale];
 
   return (
     <section id="status" className={`${styles.wrap} ${styles.section}`}>
@@ -21,7 +22,7 @@ export function Status({ locale = DEFAULT_LOCALE }: StatusProps) {
           <br />
           {ui.status.titleSub}
         </h2>
-        <p>{ui.status.desc}</p>
+        <p>{ui.status.desc}</p><p className={`${styles.eyebrow} ${styles.mono}`}>{researchNote}</p>
       </Reveal>
 
       <Reveal className={styles.moduleGrid}>

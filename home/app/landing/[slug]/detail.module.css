@@ -327,3 +327,59 @@
     gap: 12px;
   }
 }
+
+.vaultShotRow {
+  display:flex; gap:16px; overflow-x:auto; padding:0 0 12px;
+  scroll-snap-type:x proximity; scrollbar-width:thin;
+}
+.vaultShot {
+  height:clamp(340px,47vw,520px); width:auto; aspect-ratio:9/16;
+  object-fit:contain; flex-shrink:0; scroll-snap-align:start;
+  border:1px solid var(--border); border-radius:9px;
+}
+.vaultShotNote {margin:14px 0 0;font-size:13px;color:var(--text-dim);line-height:1.65;}
+@media(max-width:640px) {
+ .vaultShot {height:clamp(320px,100vw,420px);}
+}
+
+
+/* SeedVault keeps the original blue shield identity and gives the product
+   image a dedicated visual position. Other product heroes are unaffected. */
+.vaultHero {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,330px);
+  align-items:center;gap:clamp(24px,5vw,64px);
+  padding-block:clamp(70px,10vw,110px) 64px;
+}
+.vaultHero .heroHead {
+  border-left:0;padding-left:0;max-width:none;
+}
+.vaultHero h1 {font-size:clamp(28px,4.2vw,46px);}
+.vaultHeroArt {
+  position:relative;min-width:0;display:grid;place-items:center;
+  isolation:isolate;
+}
+.vaultHeroArt::before {
+  content:"";position:absolute;inset:-4%;z-index:-1;
+  background:radial-gradient(ellipse, #3879d337, transparent 68%);
+  pointer-events:none;
+}
+.vaultHeroArt img {
+  display:block;width:100%;height:auto;aspect-ratio:1;max-width:320px;
+  border-radius:16%;filter:drop-shadow(0 20px 36px #0006);
+}
+@media(max-width:760px) {
+  .vaultHero {grid-template-columns:minmax(0,1fr);gap:25px;padding-block:80px 32px;}
+  .vaultHeroArt img {max-width:210px;}
+}
+
+/* Screenshot exhibition: accessible, product-accent scroll affordance. */
+.shotRow, .vaultShotRow {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent, #3d8bff) 65%, #72879c) #202833;
+  padding-bottom: 18px;
+  overscroll-behavior-inline: contain;
+}
+.shotRow::-webkit-scrollbar, .vaultShotRow::-webkit-scrollbar { height: 8px; }
+.shotRow::-webkit-scrollbar-track, .vaultShotRow::-webkit-scrollbar-track { background: #202833; border-radius: 999px; }
+.shotRow::-webkit-scrollbar-thumb, .vaultShotRow::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--accent, #3d8bff) 65%, #72879c); border: 1px solid #202833; border-radius: 999px; }
+.shotRow:focus-visible, .vaultShotRow:focus-visible { outline: 2px solid var(--accent, #3d8bff); outline-offset: 4px; }

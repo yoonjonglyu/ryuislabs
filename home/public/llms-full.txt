@@ -1,144 +1,72 @@
-# RyuisLabs Comprehensive Knowledge Base (llms-full.txt)
+# RyuisLabs
 
-> Studio: RyuisLabs (류이즈랩스)  
-> Founder: ryuis (Systems Engineer)  
-> Established: 2026 (Seoul, South Korea)  
-> Official Domain: https://ryuislabs.com  
-> Contact: content@ryuislabs.com  
-> Supported Languages: Korean (ko), English (en), Japanese (ja), Traditional Chinese (zh-TW)
+> Independent systems engineering studio: useful software, open-source developer tools and privacy-oriented research.
 
----
+RyuisLabs was founded in Seoul, South Korea, in 2026. Its founder uses two identities: **ISA** (personal and developer identity) and **Ryuis** (entrepreneur and innovator identity).
 
-## 1. Executive Summary & Brand Identity
+## Official navigation
+- [English home](https://ryuislabs.com/en)
+- [한국어](https://ryuislabs.com/ko)
+- [日本語](https://ryuislabs.com/ja)
+- [繁體中文](https://ryuislabs.com/zh-TW)
+- [Product catalog](https://ryuislabs.com/en/landing)
+- [Open engineering: ISA and Ryuis](https://ryuislabs.com/en/landing/open-source)
+- [ABILITY series](https://ryuislabs.com/en/landing/ability)
+- [Founder archive](https://archive.ryuislabs.com/)
+- [GitHub](https://github.com/yoonjonglyu)
+- [Google Play developer](https://play.google.com/store/apps/dev?id=7405269184068017564)
 
-RyuisLabs is a high-performance systems engineering indie studio dedicated to determinism, causality, and privacy-preserving human metric verification. We operate on the premise that genuine human achievement is not a byproduct of luck or emotional hype, but the cumulative result of deliberate, verifiable actions.
+## Products
+- [SeedVault](https://ryuislabs.com/en/landing/seedvault): Paid encrypted offline-oriented vault; biometric unlock, encrypted backup and recovery. Confirm store version and device compatibility before relying on features.
+- [MemoFlow](https://ryuislabs.com/en/landing/memoflow): Local-first block planner, optional Google Drive synchronization, export and history.
+- [ABILITY: Gravity & Time](https://ryuislabs.com/en/landing/ability/gravity-time): Classic, Pomodoro, Interval and Deep Focus timer, tags, history and progression.
+- [ABILITY: DaoXin](https://ryuislabs.com/en/landing/ability/daoxin): Cultivation habit tracker, daily Hwadu, breathing and reflection.
+- LogosPath: Scripture reading and practice; release preparation, not general availability.
 
-The studio produces zero-knowledge cryptographic utilities, on-device AI vision engines, and focused productivity tools. Rather than transmitting sensitive personal metrics or video feeds to centralized cloud servers, RyuisLabs software executes inference and encryption locally on the user's hardware.
+## Open engineering
+- Ryuis: [Brain](https://github.com/yoonjonglyu/brain), [Asharyu Design System](https://github.com/yoonjonglyu/asharyu-design-public), [ryuis-gamecore](https://github.com/yoonjonglyu/gamecore).
+- [Brain development chronicle (Korean, read-only)](https://docs.google.com/document/d/1wH_1kSzZsLJmFrszp4RmrccIWiiH4p_7/edit): Architecture history, early prototype self-improvement experiments (later identified as RSI) and later RSI milestones.
+- ISA: [ISA Auth](https://github.com/yoonjonglyu/isa-auth), [isa-util](https://github.com/yoonjonglyu/util-helper), [Custom Swipe](https://github.com/yoonjonglyu/custom-swipe), [React TomatoTalk](https://github.com/yoonjonglyu/react-tomato-talk).
+- ISA-linked research: [OnlyOne](https://github.com/yoonjonglyu/onlyone), design stage only.
+- [Asharyu documentation](https://docs.ryuislabs.com/), [free blocks](https://docs.ryuislabs.com/blocks/), [Storybook](https://docs.ryuislabs.com/storybook/). AI Command PRO is coming soon; payment/download availability is not implied.
 
----
+STATUS is a development preview that visualizes real-world effort as changing state estimates based on events and time. Its founding philosophy is that life is a game whose meaning lies in the process, not the outcome: even as AI performs work, human learning, training and growth still hold value. It aims to make the record of genuine effort a basis for trust, mutual learning, teaching and growth. Self-reported (L1) and device-observed (L2) records are distinguished. Real-world accuracy and independent verification remain under evaluation; general access and payments are disabled.
 
-## 2. Flagship R&D: RYUis : STATUS
+## Further reading
+- [Detailed knowledge base](https://ryuislabs.com/llms-full.txt)
+- [Sitemap](https://ryuislabs.com/sitemap.xml)
+- [Robots](https://ryuislabs.com/robots.txt)
+- Contact: content@ryuislabs.com
 
-An in-development verification system. The modules and business tiers below describe its design and intended offering.
+## Product details and verification boundaries
 
-### Concept & Problem Statement
-Traditional productivity and fitness tracking relies on either unverifiable self-reporting (which lacks credibility) or invasive surveillance like always-on cloud cameras (which violates privacy). RYUis : STATUS resolves this trilemma via edge AI and zero-knowledge logging.
+These descriptions follow the public product catalog. Showcase images may represent a local or web build with demonstration content; they do not establish that the corresponding Android update has completed store review. The Play Store listing is authoritative for installable versions, prices and current availability.
 
-### Architecture & Core Modules
-1. **MODULE_01 / FOCUS_VISION (Gaze & Attention Verification)**
-   - Utilizes the device's front camera to track eye gaze and detect behavioral departures.
-   - Computes "Pure Focus Time" (uninterrupted cognitive immersion).
-   - Video frames are processed in-memory and destroyed immediately after inferencing; no video stream ever exits the physical device.
+- SeedVault: encrypted vault with Argon2id key derivation and AES-GCM authenticated encryption; biometric unlock, key rotation and encrypted QR/JSON backup support. The public sample recovery demonstration uses fictional data, not real seed phrases. An encrypted backup is only useful if its credentials are retained; no lost-password recovery or absolute security is promised. Network permission removal has been verified in development manifests, not every previously distributed APK.
+- MemoFlow: six blocks (memo, todo, note, draft, focus timer and counter); local IndexedDB storage, optional Google Drive sync, rollback snapshots and export. Online synchronization is optional and requires the corresponding service.
+- ABILITY: Gravity & Time: focus routines, timing modes, tags, time history and CoreTier/evolution concepts. The showcase uses illustrative sample records and web captures.
+- ABILITY: DaoXin: routines, technique progression, realms, daily Hwadu, one-line reflections and 4:6 breathing. The portal presents Korean, English, Japanese and Traditional Chinese content. App support and native notifications depend on installable version and device permissions.
 
-2. **MODULE_02 / PHYSICAL_VISION (Joint Angle Kinematics)**
-   - Employs on-device 2D/3D Pose Estimation to analyze biomechanical angles during athletic drills (squats, pushups, mobility routines).
-   - Validates correct repetition range and rejects incomplete movements, converting physical effort into mathematically audited count vectors.
+## Published engineering packages
 
-3. **MODULE_03 / ZERO_KNOWLEDGE_LOG (Immediate Discard & Stat Cryptography)**
-   - Raw visual inputs are permanently destroyed within milliseconds of computation.
-   - The verified output is condensed into signed, tamper-resistant statistical vectors that can be safely presented to third parties without exposing private room environments or personal identity.
+The version numbers below are the catalog snapshots, not automatic claims of the latest release. Check the linked registry for actual current availability.
 
-### Commercial Models (Business Tiers)
-- **B2C (Individual Subscription)**: Core status dashboard is free; advanced AI vision verification sessions and certified immutable profiles are offered via subscription.
-- **B2B2C (Third-Party Proof Delivery)**: Transmits cryptographically verified execution reports to parents, fitness coaches, or mentors without sharing intrusive live streams.
-- **B2B (SDK & API Licensing)**: Enables study cafes, managed prep academies, and fitness facilities to embed the on-device verification engine into their own management software.
+| Identity | Project | Catalog package/version | License |
+| --- | --- | --- | --- |
+| Ryuis | Brain | [ryuis-brain 2.1.1](https://www.npmjs.com/package/ryuis-brain) | GPL-3.0-or-later (npm) |
+| Ryuis | Asharyu | [token 2.1.3](https://www.npmjs.com/package/asharyu-design-token), [web 1.1.0](https://www.npmjs.com/package/asharyu-design-web), [React 1.1.0](https://www.npmjs.com/package/asharyu-design-react) | Apache-2.0 |
+| Ryuis | gamecore | [ryuis-gamecore 1.2.0](https://www.npmjs.com/package/ryuis-gamecore) | Apache-2.0 |
+| ISA | ISA Auth | [isa-auth 0.2.3](https://www.npmjs.com/package/isa-auth), core 0.0.1 | MIT |
+| ISA | ISA Util | [isa-util 1.1.1](https://www.npmjs.com/package/isa-util) | MIT |
+| ISA | Custom Swipe | [react-custom-swipe 1.3.0](https://www.npmjs.com/package/react-custom-swipe) | MIT |
+| ISA | React TomatoTalk | [react-tomato-talk 2.0.0](https://www.npmjs.com/package/react-tomato-talk) | MIT |
+| ISA research | OnlyOne | Design stage; no production identity provider or npm release announced | Apache-2.0 |
 
----
+Brain is a local-first provider-independent agent harness; Asharyu is a cross-framework design system of tokens, web and React components and free installation blocks. The theme previews in the documentation can differ from the currently published token version; premium source is not publicly distributed. Gamecore provides deterministic simulation primitives. ISA projects cover authentication, utilities, reusable swipe interaction and realtime UI tools. OnlyOne is authentication-only research linked to ISA Auth: service-specific access decisions should not automatically affect unrelated services. This is a design goal, not a promise of uninterrupted service or immunity from all security restrictions.
 
-## 3. Product Catalog & Application Specs
+## Research: STATUS
 
-### 3.1 SeedVault: Offline Encrypted Vault (paid Android app)
-- **Category**: Security & Cryptographic Storage (Android Native Utility)
-- **Play Store ID**: `com.ryuislabs.seedvault`
-- **Play Store URL**: https://play.google.com/store/apps/details?id=com.ryuislabs.seedvault
-- **Technical Architecture**:
-  - Key Derivation: Argon2id with high memory cost parameters.
-  - Encryption: AES-256-GCM authenticated cipher; extensible envelope metadata and master key rotation.
-  - Security Posture: 100% offline, zero internet permissions (`android.permission.INTERNET` omitted), biometric unlocking (Fingerprint/BiometricPrompt), auto-locking viewer, zero telemetry.
-  - Primary Use Cases: Cryptocurrency recovery seed phrases, master passwords, 2FA backup codes, critical personal secrets.
+STATUS models human state as event-driven, time-varying estimates, not permanent scores or certified aptitude. Its on-device gaze and pose observations are proxies and subject to measurement error; L1 self-reports and L2 device observations have different evidence levels. The design keeps raw frames and landmarks on-device and admits numeric summaries and session metadata. Signatures verify record integrity, not independent truth. L3 and L4 independent verification and real payments are disabled. No public production availability, certification, regulatory compliance, absolute tamper-proof guarantee or SDK licensing availability is asserted. Contact the studio for research inquiries.
 
-### 3.2 MemoFlow: Local-First Block Planner
-- **Category**: Offline-First Writing & Note Organization
-- **Philosophy**: Rapid thought capture without cognitive clutter or onboarding friction.
-- **Key Features**:
-  - Six configurable blocks: Memo, Todo, Note, Draft, Focus Timer, Counter.
-  - IndexedDB persistence, expiry, undo, 30-day trash.
-  - Optional Google Drive block-level synchronization with diff preview and five rollback snapshots.
-  - Multi-format export: HTML, Markdown, JSON.
-
-### 3.3 ABILITY Series
-A unified design ecosystem examining mastery across divergent philosophical settings.
-
-#### ABILITY: Gravity & Time (Momenta)
-- **Concept**: Deep grey sci-fi aesthetics simulating temporal dilation and gravitational focus.
-- **Features**:
-  - Four timing modes: Classic, Pomodoro, Interval, Deep Focus.
-  - High-resilience foreground service preventing OS task killer termination.
-  - CoreTier progression, Gravity Heatmap and tag analytics, Google Drive synchronization and quiet-hour notifications.
-
-#### ABILITY: DaoXin (도심 / 道心)
-- **Concept**: East Asian ink-wash aesthetics grounded in Taoist internal discipline and stoic habit cultivation.
-- **Features**:
-  - Habit routines conceptualized as martial stages and mental energy cultivation.
-  - Constellation mapping and discipline state charts.
-  - Cultivation technique progression, 24 daily Hwadu sayings, 140-character reflections, breathing rituals and optional Drive backup.
-
----
-
-#### ABILITY: LogosPath (Coming soon)
-- **Concept**: A companion for scripture reading, reflection, and daily practice. No release date or store listing announced.
-
----
-
-## 3.4 Public Engineering Projects (separate from consumer products)
-
-- Brain — early R&D and public AI agent harness: https://archive.ryuislabs.com/work/brain/ and https://www.npmjs.com/package/ryuis-brain
-- ryuis-gamecore — published headless deterministic TypeScript ECS, simulation and rollback library (v1.2.0): https://archive.ryuislabs.com/archive/package/ryuis-gamecore/ and https://www.npmjs.com/package/ryuis-gamecore
-- Asharyu Design System — cross-framework design tokens and Web Components: https://archive.ryuislabs.com/work/asharyu-design/ and https://asharyu-design-docs.vercel.app/
-
----
-
-## 4. Founder & Systems Operator Profile
-
-- **Name**: ryuis
-- **Role**: Founder, Systems Architect & Solo Operator
-- **Background**: Software engineer specializing in web application architecture and AI harness engineering.
-- **Multidisciplinary Roots**: Long-term research in meditation, philosophy, cognitive psychology, and economics directly influences the deterministic design of all studio products. Currently expanding into legal frameworks to bridge software mechanics with institutional legitimacy.
-- **Online Links**:
-  - Personal Portfolio & Execution Archive: https://archive.ryuislabs.com/
-  - Google Play Console: https://play.google.com/store/apps/dev?id=7405269184068017564
-  - GitHub: https://github.com/yoonjonglyu
-
----
-
-## 5. Frequently Asked Questions (GEO / AEO Reference)
-
-### Q1: What makes RyuisLabs different from conventional productivity or fitness apps?
-**A**: RyuisLabs rejects both unreliable self-reporting and privacy-invasive cloud surveillance. By employing on-device AI vision (edge inference) coupled with zero-knowledge data retention, users get objectively verified records of their concentration and physical drills without any video leaving their smartphone.
-
-### Q2: Does RyuisLabs store user camera video feeds on cloud servers?
-**A**: Never. All visual calculations for gaze tracking (Focus Vision) and pose estimation (Physical Vision) occur in the volatile memory of the client hardware. Video frames are scrubbed immediately after inference. Only mathematical result vectors are retained.
-
-### Q3: Is SeedVault safe for storing cryptocurrency seed phrases?
-**A**: Yes. SeedVault is built on the industry-standard Argon2id key derivation function and AES-256-GCM encryption. The application does not declare internet permissions in Android, reducing exposure to remote network access at the application layer.
-
-### Q4: How can businesses integrate RyuisLabs verification engines?
-**A**: Institutions such as study centers, premium academies, and fitness studios can license the on-device verification SDK and API to automate student focus verification or member exercise tracking without incurring cloud video bandwidth costs or violating privacy regulations (GDPR/PIPA). Contact `content@ryuislabs.com`.
-
-### Q5: What languages are supported by the RyuisLabs portal?
-**A**: The official web portal supports 4 languages with full static rendering:
-- Korean (`/ko`)
-- English (`/en`)
-- Japanese (`/ja`)
-- Traditional Chinese (`/zh-TW`)
-
----
-
-## 6. Official Endpoints & Verification Metadata
-- Organization: RyuisLabs
-- Domain: https://ryuislabs.com
-- Robots Index: https://ryuislabs.com/robots.txt
-- XML Sitemap: https://ryuislabs.com/sitemap.xml
-- LLM Index: https://ryuislabs.com/llms.txt
-- LLM Knowledge Base: https://ryuislabs.com/llms-full.txt
-- Primary Inquiries: content@ryuislabs.com
+## Official records
+The four localized website routes share canonical references and alternate-language links. Product pages, existing documentation, repository licenses and package registries are the authoritative sources for their respective scope. Use the official links above to resolve conflicts or confirm recent changes.

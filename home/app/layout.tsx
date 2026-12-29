@@ -12,33 +12,20 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-import { SITE_URL } from "@/constants/seo";
+import { SITE_URL, SEO_DATA } from "@/constants/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "RyuisLabs (류이즈랩스) — 온디바이스 AI 비전 & 프라이버시 보존 상태 검증 엔진",
+    default: SEO_DATA.ko.title,
     template: "%s | RyuisLabs",
   },
-  description:
-    "RyuisLabs는 온디바이스 AI 비전과 제로 지식(Zero-Knowledge) 원칙을 결합하여, 개인의 몰입과 훈련 과정을 프라이버시 침해 없이 정밀하게 검증하고 데이터화하는 시스템 엔지니어링 스튜디오입니다.",
+  description: SEO_DATA.ko.description,
   applicationName: "RyuisLabs",
   authors: [{ name: "ryuis", url: "https://yoonjonglyu.github.io" }],
   creator: "ryuis",
   publisher: "RyuisLabs",
-  keywords: [
-    "RyuisLabs",
-    "류이즈랩스",
-    "RYUis : STATUS",
-    "온디바이스 AI",
-    "Zero-Knowledge",
-    "프라이버시 보존",
-    "몰입 검증",
-    "SeedVault",
-    "MemoFlow",
-    "Gravity Time",
-    "DaoXin",
-  ],
+  keywords: SEO_DATA.ko.keywords,
   robots: {
     index: true,
     follow: true,
@@ -53,9 +40,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "RyuisLabs",
-    title: "RyuisLabs — On-Device AI Vision & Privacy-Preserving State Verification",
-    description:
-      "Deterministic systems engineering studio developing on-device AI vision and zero-knowledge status verification engines.",
+    title: SEO_DATA.en.title,
+    description: SEO_DATA.en.description,
     url: SITE_URL,
     images: [
       {
@@ -68,9 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RyuisLabs — On-Device AI Vision & State Verification",
-    description:
-      "Deterministic systems engineering studio developing on-device AI vision and zero-knowledge status verification engines.",
+    title: SEO_DATA.en.title,
+    description: SEO_DATA.en.description,
     images: ["/logo.png"],
   },
 };

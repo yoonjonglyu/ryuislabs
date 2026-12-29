@@ -44,3 +44,11 @@ export const vaultCopy = {
     ]
   }
 } as const
+
+
+export const vaultScreenshotCopy = {
+  ko: { note: '가상 데이터로 촬영한 앱 미리보기입니다. 생체 인증은 지원되는 Android 기기에서 선택적으로 사용할 수 있으며 마스터 비밀번호를 대신하지 않습니다.', alt: ['로컬 암호화 금고', '암호화 항목 분류 및 검색', '잠긴 항목과 선택형 생체 인증 안내', '암호화 QR 내보내기', '백업 구조와 복호화 검사'] },
+  en: { note: 'App previews use sample data. Optional biometrics are available on supported Android devices and do not replace your master password.', alt: ['Local encrypted vault', 'Organized encrypted items', 'Locked item and optional biometric information', 'Encrypted QR export', 'Backup structure and decryption check'] },
+  ja: { note: '画面例はサンプルデータです。対応する Android 端末で生体認証を選択できますが、マスターパスワードの代わりにはなりません。', alt: ['端末内の暗号化保管庫', '暗号化した項目の分類と検索', 'ロックされた項目と任意の生体認証', '暗号化QRの書き出し', 'バックアップの構造と復号確認'] },
+  'zh-TW': { note: '應用程式預覽使用示範資料。支援的 Android 裝置可選用生物辨識，但不能取代主密碼。', alt: ['裝置內的加密保險庫', '加密資料的分類與搜尋', '已鎖定的資料和生物辨識選項', '加密QR碼匯出', '備份結構與解密檢查'] },
+} as const;

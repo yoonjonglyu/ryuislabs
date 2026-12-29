@@ -30,55 +30,55 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
     statusModules: [
       {
         ref: 'MODULE_01 / FOCUS_VISION',
-        title: '시선 추적 몰입 검증',
+        title: '시선 추적 몰입 추정',
         description:
-          '전면 카메라로 시선과 이탈 여부를 감지해 순수 몰입 시간(Pure Focus Time)을 산출합니다. 영상은 기기 밖으로 나가지 않습니다.',
+          '기기 안에서 시선과 얼굴 움직임을 분석해 몰입 시간의 단서를 기록합니다. 시선만으로 집중의 진실성이나 능력을 판단하지 않습니다.',
       },
       {
         ref: 'MODULE_02 / PHYSICAL_VISION',
         title: '관절 각도 동작 카운팅',
         description:
-          'Pose Estimation으로 운동 동작의 유효 각도를 분석해, 자가 신고가 아닌 검증된 수행 횟수를 기록합니다.',
+          'Pose Estimation으로 지원하는 운동의 관절 각도와 반복 동작을 분석합니다. 자세와 측정 환경에 따른 오차를 고려해 수행 기록을 보완합니다.',
       },
       {
-        ref: 'MODULE_03 / ZERO_KNOWLEDGE_LOG',
-        title: '즉시 폐기, 스탯만 보존',
+        ref: 'MODULE_03 / EVIDENCE_LOG',
+        title: '원본 없이, 근거만 보존',
         description:
-          '원본 데이터는 연산 직후 파기되고, 암호화된 통계 벡터만 남아 제3자에게 조작 불가능한 리포트로 전달됩니다.',
+          '원본 영상과 신체 특징점은 기기 안에서 처리합니다. 수치 요약과 기록의 출처를 남기고, 서명으로 기록 무결성을 확인하는 구조입니다.',
       },
     ],
     targetAudience: [
       {
         label: 'FOR_USER',
-        role: '수행 주체 — 수험생, 자기계발/홈트레이닝 유저',
+        role: '수행 주체 — 학습·자기계발·운동',
         description:
-          '얼굴과 방을 노출하지 않고도 자신의 몰입과 수행을 스스로에게, 그리고 필요한 사람에게 증명할 수 있습니다.',
+          '매일의 학습과 운동, 습관을 기록하고 자신의 변화와 성장 흐름을 확인합니다. 단순한 점수 경쟁보다 쌓아온 과정이 중요합니다.',
       },
       {
         label: 'FOR_THIRD_PARTY',
-        role: '신뢰 주체 — 학부모, PT 코치, 관리형 시설',
+        role: '신뢰 주체 — 학부모·코치·교육 및 운동 시설',
         description:
-          '실시간 감시 없이도 조작 불가능한 결과 리포트를 받아, 관계의 신뢰를 데이터로 확인할 수 있습니다.',
+          '사용자가 동의한 기록과 근거 수준을 공유하여 실시간 영상 감시 없이 수행 과정을 이해할 수 있는 방식을 지향합니다.',
       },
     ],
     businessTiers: [
       {
         tag: 'B2C',
-        title: '프리미엄 검증 구독',
+        title: '개인 성장 도구',
         description:
-          '기본 상태창은 무료, AI 비전 검증 세션과 인증 프로필은 구독형으로 제공합니다.',
+          '기본 상태창과 기록 기능을 바탕으로 고급 관측·분석 구독을 검토합니다. 돈으로 스탯을 살 수 없다는 원칙을 유지합니다.',
       },
       {
         tag: 'B2B2C',
-        title: '제3자 증명 리포트',
+        title: '제3자 수행 리포트',
         description:
-          '원본 영상 없이 검증된 결과만 학부모·코치에게 알림으로 전달합니다.',
+          '사용자 동의를 바탕으로 원본 영상이 아닌 기록 요약과 근거 수준을 공유하는 모델을 검토합니다.',
       },
       {
         tag: 'B2B',
         title: 'SDK / API 라이선스',
         description:
-          '스터디카페, 관리형 학원, 피트니스 시설이 자체 서비스에 검증 엔진을 연동합니다.',
+          '교육 및 피트니스 서비스가 상태 엔진과 관측 기술을 활용할 수 있는 연동 모델을 연구합니다.',
       },
     ],
     founderProfile: {
@@ -134,55 +134,55 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
     statusModules: [
       {
         ref: 'MODULE_01 / FOCUS_VISION',
-        title: 'Gaze Tracking Focus Verification',
+        title: 'Gaze Tracking Focus Estimation',
         description:
-          'Calculates Pure Focus Time by detecting gaze vector and deviation via on-device front camera. Video frames never leave the device.',
+          'Analyze gaze and facial movements on-device to record cues associated with focus time. Gaze alone cannot establish actual concentration or ability.',
       },
       {
         ref: 'MODULE_02 / PHYSICAL_VISION',
-        title: 'Kinematic Angle Repetition Counting',
+        title: 'Kinematic Repetition Counting',
         description:
-          'Analyzes valid motion angles with Pose Estimation to log verified repetitions rather than self-reported assertions.',
+          'Pose estimation analyzes joint angles and completed movements for supported exercises. Practice records account for limitations in posture and capture conditions.',
       },
       {
-        ref: 'MODULE_03 / ZERO_KNOWLEDGE_LOG',
-        title: 'Immediate Purge, Stats Preserved',
+        ref: 'MODULE_03 / EVIDENCE_LOG',
+        title: 'Preserve Evidence, Not Raw Footage',
         description:
-          'Raw footage is destroyed immediately post-computation. Only encrypted statistical vectors remain to deliver tamper-proof third-party reports.',
+          'Raw video and body landmarks are processed on-device. Numeric summaries and evidence origins are retained; signatures verify the integrity of the record.',
       },
     ],
     targetAudience: [
       {
         label: 'FOR_USER',
-        role: 'Performing Subject — Students, Self-learners & Home Trainees',
+        role: 'For individuals — Learning, self-development & training',
         description:
-          'Prove your sustained focus and rigorous execution to yourself and stakeholders without ever exposing facial or domestic video.',
+          'Record daily study, exercise and habits to see patterns of change. The process you build matters more than a score.',
       },
       {
         label: 'FOR_THIRD_PARTY',
-        role: 'Trust Stakeholder — Parents, PT Coaches & Supervised Academies',
+        role: 'For trusted partners — Parents, coaches & facilities',
         description:
-          'Receive tamper-proof verification reports without invasive real-time surveillance, grounding relational trust in immutable data.',
+          'Explore consent-based sharing of records and their evidence levels to understand practice without live video surveillance.',
       },
     ],
     businessTiers: [
       {
         tag: 'B2C',
-        title: 'Premium Verification Subscription',
+        title: 'Personal growth tools',
         description:
-          'Core HUD is free. AI vision verification sessions and certified achievement profiles are provided via subscription.',
+          'Explore subscriptions for advanced observation and analysis alongside the core status and logging experience. Money cannot buy stats.',
       },
       {
         tag: 'B2B2C',
-        title: 'Third-Party Proof Reports',
+        title: 'Third-party practice reports',
         description:
-          'Dispatches verified progress and milestone alerts to parents and coaches with zero raw media transmission.',
+          'Explore consent-based sharing of record summaries and evidence levels, without raw footage.',
       },
       {
         tag: 'B2B',
-        title: 'SDK / API Licensing',
+        title: 'SDK / API licensing',
         description:
-          'Study lounges, prep institutes, and fitness studios embed our tamper-proof verification engine directly into native systems.',
+          'Research integration models for education and fitness services using the state engine and observation capabilities.',
       },
     ],
     founderProfile: {
@@ -238,55 +238,55 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
     statusModules: [
       {
         ref: 'MODULE_01 / FOCUS_VISION',
-        title: '視線追跡による没入検証',
+        title: '視線追跡による集中の推定',
         description:
-          'フロントカメラで視線と集中離脱を検知し、純粋な没入時間（Pure Focus Time）を算出。映像が端末外へ送信されることは一切ありません。',
+          '端末内で視線や顔の動きを解析し、集中時間の手がかりを記録します。視線だけで実際の集中や能力を判断することはできません。',
       },
       {
         ref: 'MODULE_02 / PHYSICAL_VISION',
         title: '関節角度による動作カウント',
         description:
-          'ポーズ推定（Pose Estimation）で運動の有効角度を解析し、自己申告ではなく客観的に検証された反復回数を記録します。',
+          'ポーズ推定で対応する運動の関節角度と反復動作を解析します。姿勢や撮影環境による誤差を考慮して実践記録を補います。',
       },
       {
-        ref: 'MODULE_03 / ZERO_KNOWLEDGE_LOG',
-        title: '即時破棄・統計値のみ保存',
+        ref: 'MODULE_03 / EVIDENCE_LOG',
+        title: '元映像ではなく、証拠を保存',
         description:
-          '元映像データは演算直後に破棄され、暗号化された統計ベクトルのみが改ざん不能なレポートとして第三者へ共有されます。',
+          '元映像と身体の特徴点は端末内で処理します。数値の要約と記録の出所を残し、署名によって記録の完全性を確認する設計です。',
       },
     ],
     targetAudience: [
       {
         label: 'FOR_USER',
-        role: '実践主体 — 受験生、自己研鑽・ホームトレーニング層',
+        role: '実践主体 — 学習・自己研鑽・トレーニング',
         description:
-          '顔や室内の様子を晒すことなく、自らの没入と実践を自分自身、そして関係者へ客観的に証明できます。',
+          '日々の学習、運動、習慣を記録し、自分の変化と成長を確認します。点数の競争よりも、積み重ねた過程を重視します。',
       },
       {
         label: 'FOR_THIRD_PARTY',
-        role: '信頼主体 — 保護者、パーソナルトレーナー、管理型施設',
+        role: '信頼主体 — 保護者・コーチ・教育及び運動施設',
         description:
-          '侵入的な監視を行うことなく改ざん不能なレポートを受け取り、データに裏打ちされた堅牢な信頼関係を構築できます。',
+          '本人の同意に基づき記録と証拠レベルを共有し、リアルタイムの映像監視なしで実践の過程を理解できる方法を目指します。',
       },
     ],
     businessTiers: [
       {
         tag: 'B2C',
-        title: 'プレミアム検証サブスクリプション',
+        title: '個人の成長を支えるツール',
         description:
-          '基本ステータス機能は無料。AIビジョン検証セッションおよび公式認証プロファイルはサブスクリプションで提供します。',
+          '基本のステータスと記録機能に加え、高度な観測・分析のサブスクリプションを検討します。お金でステータスを購入できない原則を維持します。',
       },
       {
         tag: 'B2B2C',
-        title: '第三者証明レポート',
+        title: '第三者向け実践レポート',
         description:
-          '元映像を送ることなく、検証済みレポートと進捗通知のみを保護者やトレーナーへ安全に届けます。',
+          '本人の同意に基づき、元映像ではなく記録の要約と証拠レベルを共有するモデルを検討します。',
       },
       {
         tag: 'B2B',
         title: 'SDK / API ライセンス',
         description:
-          '自習室、管理型学習塾、フィットネス施設が自社プラットフォームへ検証エンジンをシームレスに組み込めます。',
+          '教育・フィットネスサービスで状態エンジンと観測技術を利用できる連携モデルを研究します。',
       },
     ],
     founderProfile: {
@@ -342,55 +342,55 @@ export const COMPANY_TRANSLATIONS: Record<Locale, CompanyTranslationData> = {
     statusModules: [
       {
         ref: 'MODULE_01 / FOCUS_VISION',
-        title: '視線追蹤專注驗證',
+        title: '視線追蹤專注估計',
         description:
-          '透過前置鏡頭偵測視線指向與注意力偏移，精算純專注時間（Pure Focus Time）。原始視訊絕不傳輸至設備之外。',
+          '在裝置內分析視線與臉部動作，記錄與專注時間相關的線索。視線本身無法證明實際專注程度或能力。',
       },
       {
         ref: 'MODULE_02 / PHYSICAL_VISION',
         title: '關節角度動作計數',
         description:
-          '運用姿態估計（Pose Estimation）分析人體動作有效幾何角度，記錄客觀驗證之鍛鍊次數，杜絕自欺式申報。',
+          '運用姿態估計分析支援運動的關節角度及完成的反覆動作，考量姿勢與拍攝環境的限制，輔助練習紀錄。',
       },
       {
-        ref: 'MODULE_03 / ZERO_KNOWLEDGE_LOG',
-        title: '即時銷毀，僅存特徵指標',
+        ref: 'MODULE_03 / EVIDENCE_LOG',
+        title: '保留證據，而非原始影像',
         description:
-          '原始視訊運算後立即銷毀，僅保留加密特徵向量與統計摘要，向第三方提供不可篡改之客觀報告。',
+          '原始影像與身體特徵點在裝置內處理，保留數值摘要及紀錄來源，透過數位簽章確認紀錄完整性。',
       },
     ],
     targetAudience: [
       {
         label: 'FOR_USER',
-        role: '實踐主體 — 考生、自我研習者與居家健身人士',
+        role: '實踐主體 — 學習、自我成長與運動',
         description:
-          '無需暴露面容或個人私密空間，即可向自己與監督者客觀證明深層專注與嚴謹實踐。',
+          '記錄每日學習、運動與習慣，觀察自己的變化與成長。比起分數競爭，更重視累積的過程。',
       },
       {
         label: 'FOR_THIRD_PARTY',
-        role: '信任主體 — 家長、私人教練、管理型研習機構',
+        role: '信任主體 — 家長、教練、教育及運動設施',
         description:
-          '無需進行侵入式即時監視，即可取得防篡改之客觀成果報告，以數據鞏固各方信任。',
+          '在使用者同意下分享紀錄及證據等級，探索不需即時影像監控也能理解實踐過程的方式。',
       },
     ],
     businessTiers: [
       {
         tag: 'B2C',
-        title: '進階驗證訂閱方案',
+        title: '個人成長工具',
         description:
-          '核心狀態面板基礎版免費提供，AI 視覺深度驗證工作階段與認證成就檔案採訂閱制服務。',
+          '在基本狀態儀表板與紀錄功能之外，研議進階觀測及分析訂閱。維持金錢無法購買狀態數值的原則。',
       },
       {
         tag: 'B2B2C',
-        title: '第三方客觀證明報告',
+        title: '第三方實踐報告',
         description:
-          '在絕不傳輸原始影像的前提下，將經驗證之進度摘要與關鍵通知發送至家長或教練終端。',
+          '在本人同意下，研議分享紀錄摘要及證據等級，而非原始影像的模式。',
       },
       {
         tag: 'B2B',
         title: 'SDK / API 授權整合',
         description:
-          'K書中心、升學補習機構與健身場館可將本驗證引擎無縫整合至自有管理系統。',
+          '研究教育與健身服務如何整合狀態引擎及觀測技術的模式。',
       },
     ],
     founderProfile: {
