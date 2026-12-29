@@ -1,3 +1,5 @@
+import VaultGuide from '@/components/seedvault/VaultGuide';
+import { vaultCopy } from '@/constants/translations/vault';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -164,6 +166,10 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
                 {ui.detail.comingSoonNotice}
               </span>
             )}
+            {slug === 'seedvault' && <>
+              <a href="#vault-demo" className={styles.btn + ' ' + styles.btnGhost}>{vaultCopy[locale].demo[0]}</a>
+              <a href="#vault-trust" className={styles.btn + ' ' + styles.btnGhost}>{vaultCopy[locale].trust}</a>
+            </>}
             {product.webUrl && (
               <a href={product.webUrl} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnGhost} ${styles.mono}`}>
                 {ui.detail.openWeb}
@@ -180,6 +186,12 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
           </div>
         </div>
       </section>
+
+      {slug === 'seedvault' && (
+        <section id="vault-demo" className={styles.wrap} style={{ scrollMarginTop: 80 }}>
+          <VaultGuide locale={locale} />
+        </section>
+      )}
 
       <section className={`${styles.wrap} ${styles.section}`}>
         <Reveal className={styles.featureGrid}>

@@ -123,15 +123,14 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
       seedvault: {
         slug: 'seedvault',
         name: 'SeedVault: Encrypted Vault',
-        tagline: '오프라인 암호화 금고',
+        tagline: '기기를 바꿔도 다시 열 수 있도록',
         ref: 'STANDALONE_TOOL',
         accent: '#22D3C4',
         status: 'live',
         pricing: 'paid',
         projectUrl: 'https://archive.ryuislabs.com/work/seedvault/',
         version: '1.0.4',
-        intro:
-          '시드 문구, 개인 키와 민감한 텍스트를 위한 유료 오프라인 Android 금고입니다. Argon2id 키 유도와 AES-256-GCM으로 데이터를 기기에서 암호화하며 별도 백엔드가 필요하지 않습니다.',
+        intro: '시드 문구와 개인 키, 민감한 텍스트를 Android 기기에서 암호화하세요. 항목은 QR로 내보내고, 금고 전체는 별도 파일로 백업하세요.',
         features: [
           {
             title: 'CRYPTO-AGILE ENCRYPTION',
@@ -146,8 +145,8 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
             desc: '시드 문구, 개인 키와 민감한 텍스트를 한곳에서 관리하고 개별 항목의 비밀번호를 설정합니다.',
           },
           {
-            title: 'AIR-GAPPED QR BACKUP',
-            desc: 'QR 및 파일을 통한 오프라인 백업과 복원 사전 검증을 제공합니다.',
+            title: '백업과 복구',
+            desc: '기기 밖에 전체 백업 파일을 보관하세요. 복구에는 당시 마스터 비밀번호가 필요합니다.',
           },
         ],
         screenshots: PRODUCT_SCREENSHOTS.seedvault,
@@ -318,15 +317,14 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
       seedvault: {
         slug: 'seedvault',
         name: 'SeedVault: Encrypted Vault',
-        tagline: 'Offline encrypted vault',
+        tagline: 'Keep access when you change phones',
         ref: 'STANDALONE_TOOL',
         accent: '#22D3C4',
         status: 'live',
         pricing: 'paid',
         projectUrl: 'https://archive.ryuislabs.com/work/seedvault/',
         version: '1.0.4',
-        intro:
-          'A paid offline Android vault for seed phrases, private keys, and sensitive text. Argon2id key derivation and AES-256-GCM encrypt data on the device without a dedicated backend.',
+        intro: 'Encrypt seed phrases, private keys and sensitive text on Android. Export an item as a QR code or back up the entire vault to a separate file.',
         features: [
           {
             title: 'CRYPTO-AGILE ENCRYPTION',
@@ -341,8 +339,8 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
             desc: 'Organize seed phrases, private keys, and sensitive text with per-item passwords.',
           },
           {
-            title: 'AIR-GAPPED QR BACKUP',
-            desc: 'Offline QR and file backup with preflight validation before restoration.',
+            title: 'BACKUP AND RECOVERY',
+            desc: 'Keep a full backup file off your device. Restoring it requires the master password used at export.',
           },
         ],
         screenshots: PRODUCT_SCREENSHOTS.seedvault,
@@ -513,15 +511,14 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
       seedvault: {
         slug: 'seedvault',
         name: 'SeedVault: Encrypted Vault',
-        tagline: 'オフライン暗号化保管庫',
+        tagline: '機種変更に備えて保管する',
         ref: 'STANDALONE_TOOL',
         accent: '#22D3C4',
         status: 'live',
         pricing: 'paid',
         projectUrl: 'https://archive.ryuislabs.com/work/seedvault/',
         version: '1.0.4',
-        intro:
-          'シードフレーズ、秘密鍵、機密テキストを管理する有料のオフライン Android 保管庫です。Argon2id 鍵導出と AES-256-GCM で端末内のデータを暗号化し、専用バックエンドは不要です。',
+        intro: 'シードフレーズ、秘密鍵、大切なテキストをAndroid端末で暗号化。項目はQRで、保管庫全体は別のファイルに書き出せます。',
         features: [
           {
             title: 'CRYPTO-AGILE ENCRYPTION',
@@ -536,8 +533,8 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
             desc: 'シードフレーズ、秘密鍵、機密テキストを一括管理し、項目ごとのパスワードを設定できます。',
           },
           {
-            title: 'AIR-GAPPED QR BACKUP',
-            desc: 'QR とファイルによるオフラインバックアップと復元前の検証を提供します。',
+            title: 'バックアップと復元',
+            desc: '完全なバックアップは端末外に保管してください。復元には当時のマスターパスワードが必要です。',
           },
         ],
         screenshots: PRODUCT_SCREENSHOTS.seedvault,
@@ -708,15 +705,14 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
       seedvault: {
         slug: 'seedvault',
         name: 'SeedVault: Encrypted Vault',
-        tagline: '離線加密保險庫',
+        tagline: '換手機後也能重新開啟',
         ref: 'STANDALONE_TOOL',
         accent: '#22D3C4',
         status: 'live',
         pricing: 'paid',
         projectUrl: 'https://archive.ryuislabs.com/work/seedvault/',
         version: '1.0.4',
-        intro:
-          '為助記詞、私鑰及敏感文字設計的付費離線 Android 保險庫。透過 Argon2id 金鑰衍生與 AES-256-GCM 在裝置內加密資料，不需要專用後端伺服器。',
+        intro: '在 Android 裝置上加密助記詞、私鑰與機密文字。單筆資料可匯出為 QR 碼，整個保險庫則可另存為備份檔。',
         features: [
           {
             title: 'CRYPTO-AGILE ENCRYPTION',
@@ -731,8 +727,8 @@ export const PRODUCTS_TRANSLATIONS: Record<Locale, ProductsTranslationData> = {
             desc: '集中管理助記詞、私鑰與敏感文字，並設定個別項目密碼。',
           },
           {
-            title: 'AIR-GAPPED QR BACKUP',
-            desc: '支援透過 QR 與檔案離線備份，還原前可先驗證資料。',
+            title: '備份與還原',
+            desc: '請將完整備份檔存放在裝置外。還原需要備份時的主密碼。',
           },
         ],
         screenshots: PRODUCT_SCREENSHOTS.seedvault,
